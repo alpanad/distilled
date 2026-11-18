@@ -1,0 +1,95 @@
+---
+# ─────────────────────────────────────────────────────────
+# NEW ISSUE TEMPLATE
+# 1. Copy this file into _posts/ and rename it YYYY-MM-DD-issue-NN.html
+#    (the date must be the day you publish; future dates stay hidden
+#    until that day arrives and the site rebuilds).
+# 2. Fill in every field below and every [[ ]] placeholder.
+# 3. Search for TODO-LINK before you commit: every link needs a real URL.
+# ─────────────────────────────────────────────────────────
+title: "[[Short issue title]]"
+issue: 2
+date: 2026-10-30 09:00:00 +0530
+description: "[[One sentence for search results and LinkedIn previews]]"
+one_line: "[[The week in one line]]"
+story_title: "[[Story of the week headline]]"
+signals:
+  - "[[Signal 1 headline]]"
+  - "[[Signal 2 headline]]"
+  - "[[Signal 3 headline]]"
+ticker:
+  - "[[topic]]"
+  - "[[topic]]"
+awesome_added:
+  - { name: "[[Item]]", note: "[[what it is, a few words]]" }
+---
+
+<!-- STORY OF THE WEEK -->
+<section class="story" id="story"><div class="wrap">
+  <div>
+    <span class="tag">Story of the week</span>
+    <h2>[[Story headline]]</h2>
+    <p>[[What happened, in two sentences]]</p>
+    <p><strong>Why it matters:</strong> [[the consequence for builders or buyers]]</p>
+    <p class="src">[[Company]], reported by <a href="TODO-LINK">[[Source]]</a></p>
+  </div>
+  <!-- Maturity track. Set --pos to move the marker:
+       Research 0%, Pilot 33.3%, Launch 66.6%, At scale 100%. -->
+  <div class="track-card" data-reveal style="--pos:66.6%">
+    <h3>Where it really is</h3>
+    <p class="sub">[[One line on maturity]]</p>
+    <div class="rail"><div class="plan"></div><div class="fill"></div><div class="marker"></div></div>
+    <div class="stops"><span>Research</span><span>Pilot</span><span>Launch</span><span>At scale</span></div>
+    <div class="chips"><span class="chip c-launch">[[Maturity]]</span><span class="chip c-watch">Monitor closely</span></div>
+  </div>
+</div></section>
+
+<!-- NUMBERS -->
+<section id="numbers"><div class="wrap">
+  <p class="oneline">[[The week in one line, same as one_line above]]</p>
+  <div class="stats" data-reveal>
+    <div class="stat"><div class="n" data-count="0">0</div><div class="l">items analyzed: [[N]] preprints, [[N]] news stories</div></div>
+    <div class="stat"><div class="n"><span data-count="0">0</span> <small>of [[total]]</small></div>
+      <div class="split" aria-hidden="true"><i style="--w:90%;background:#7F77DD"></i><i style="--w:5%;background:#EF9F27"></i><i style="--w:5%;background:#1D9E75"></i></div>
+      <div class="l">ready for real use: [[N]] pilots, [[N]] launches</div></div>
+    <div class="stat"><div class="n" data-count="0">0</div><div class="l">items touched [[busiest topic]]</div></div>
+    <div class="stat"><div class="n" data-count="0">0</div><div class="l">papers on [[biggest cluster]]</div></div>
+  </div>
+</div></section>
+
+<!-- SIGNALS: copy the <article> block for each of the three -->
+<section id="signals" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Top signals</h2><p>Ranked by how much they change what you'd build</p></div>
+  <article class="signal">
+    <div class="rank" aria-hidden="true">1</div>
+    <div>
+      <h3>[[Signal headline]]</h3>
+      <p class="why"><strong>Why it matters:</strong> [[...]]</p>
+      <p class="detail">[[What the papers or companies did]]</p>
+      <div class="foot"><span class="papers">[[Paper names]]</span><span class="chip c-research">Research</span><span class="chip c-watch">Monitor closely</span></div>
+    </div>
+  </article>
+</div></section>
+
+<!-- WEEKEND TRIAL -->
+<section id="trial" style="padding-top:0"><div class="wrap">
+  <div class="trial">
+    <div>
+      <span class="chip c-try">Weekend trial</span>
+      <h3>[[What to try]]</h3>
+      <p>[[Why it's worth a few hours]]</p>
+      <ol class="steps">
+        <li><label><input type="checkbox"><span>[[Step 1]]</span></label></li>
+        <li><label><input type="checkbox"><span>[[Step 2]]</span></label></li>
+        <li><label><input type="checkbox"><span>[[Step 3]]</span></label></li>
+      </ol>
+      <p class="progress-note" id="trial-note" role="status"></p>
+      <p class="note">[[Caveats: hardware, licenses, whether code is released]]</p>
+    </div>
+    <div class="dropper" aria-hidden="true"><svg viewBox="0 0 220 220"><path d="M60 30H160" stroke="#5DCAA5" stroke-width="10" stroke-linecap="round"/><path d="M60 30H160" stroke="#0B1020" stroke-width="5" stroke-linecap="round"/><path d="M110 34C106 40 106 44 110 44C114 44 114 40 110 34Z" fill="#FAC775"/><g class="falling"><path d="M110 52C101 64 101 74 110 74C119 74 119 64 110 52Z" fill="#FAC775"/><ellipse cx="107" cy="65" rx="2" ry="3.6" fill="#fff" opacity=".8"/></g><ellipse cx="110" cy="196" rx="70" ry="12" fill="none" stroke="#EF9F27" stroke-opacity=".35" stroke-width="1.5"/><ellipse class="ripple" cx="110" cy="188" rx="40" ry="8" fill="none" stroke="#EF9F27" stroke-width="2"/></svg></div>
+  </div>
+</div></section>
+
+<!-- RADAR and RESEARCH and PULSE:
+     copy these three sections from the previous issue in _posts/
+     and update the companies, papers and counts. -->

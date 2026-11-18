@@ -1,0 +1,16 @@
+{% comment %} Previous = older issue, next = newer issue. {% endcomment %}
+<nav class="issue-pager" aria-label="Issue navigation">
+  {% if page.previous %}
+    <a class="prev" href="{{ page.previous.url | relative_url }}"><small>Previous issue</small><b>{{ page.previous.title }}</b></a>
+  {% else %}
+    <span class="prev off"><small>Previous issue</small>This is the first one</span>
+  {% endif %}
+  <a class="all" href="{{ '/archive/' | relative_url }}">All issues</a>
+  {% if page.next %}
+    <a class="next" href="{{ page.next.url | relative_url }}"><small>Next issue</small><b>{{ page.next.title }}</b></a>
+  {% else %}
+    {% assign next_ts = page.date | date: "%s" | plus: 604800 %}
+    {% assign now_ts = site.time | date: "%s" | plus: 0 %}
+    <span class="next off"><small>Next issue</small>{% if next_ts > now_ts %}Arrives {{ next_ts | date: "%b %-d" }}{% else %}Coming soon{% endif %}</span>
+  {% endif %}
+</nav>

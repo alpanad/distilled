@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/distilled.css' | relative_url }}">
+<noscript><style>.rail .fill{width:var(--pos,66.6%)}.rail .marker{left:var(--pos,66.6%)}.split i,.bar .f{width:var(--w)}.paper::after,.issue-row::after{transform:scaleX(1)}.readme .line{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+{% include header.html %}
+<main>
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/distilled.js' | relative_url }}" defer></script>
+</body>
+</html>

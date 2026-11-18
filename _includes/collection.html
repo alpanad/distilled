@@ -1,0 +1,17 @@
+{% assign src = page %}
+{% unless src.awesome_added %}{% assign src = site.posts.first %}{% endunless %}
+<section id="collection"><div class="wrap">
+  <div class="collect">
+    <div>
+      <h2>The collection</h2>
+      <p>The links worth keeping from every issue go into <strong>awesome-physical-ai</strong>, an open list on GitHub sorted by theme. Star it to follow along, or open a pull request to add something we missed.</p>
+      <div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="{{ site.awesome_url }}">Open on GitHub</a></div>
+    </div>
+    {% if src.awesome_added %}
+    <div class="readme" data-reveal>
+      <div class="bar-top"><i></i><i></i><i></i><span>awesome-physical-ai / README.md</span></div>
+<pre><span class="line" style="--i:0"><span class="h"># Awesome Physical AI</span></span><span class="line" style="--i:1"><span class="c">&gt; Added from Issue {{ src.issue | prepend: '0' | slice: -2, 2 }}:</span></span><span class="line" style="--i:2"> </span>{% for l in src.awesome_added %}<span class="line" style="--i:{{ forloop.index | plus: 2 }}">- <span class="s">[{{ l.name }}]</span> {% if l.tag %}<span class="k">{{ l.tag }}</span> {% endif %}{{ l.note }}</span>{% endfor %}</pre>
+    </div>
+    {% endif %}
+  </div>
+</div></section>

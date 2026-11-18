@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{% assign latest = site.posts.first %}
+{% if latest %}
+  {% capture latest_url %}{{ latest.url | relative_url }}{% endcapture %}
+  {% capture latest_no %}{{ latest.issue | prepend: '0' | slice: -2, 2 }}{% endcapture %}
+  {% capture cta %}Read Issue {{ latest_no }}{% endcapture %}
+{% else %}
+  {% capture latest_url %}#join{% endcapture %}
+  {% capture cta %}Get the first issue{% endcapture %}
+{% endif %}
+
+{% include lab-hero.html kicker="Physical AI, every Friday" lede=site.description cta_href=latest_url cta_label=cta %}
+{% include ticker.html topics=latest.ticker %}
+
+{% if latest %}
+<section class="latest" id="latest"><div class="wrap">
+  <div>
+    <span class="tag">Latest issue</span>
+    <h2>{{ latest.title }}</h2>
+    <p class="meta">Issue {{ latest_no }}, published {{ latest.date | date: "%B %-d, %Y" }}</p>
+    <p>{{ latest.one_line }}</p>
+    {% if latest.story_title %}<p><strong style="color:#fff">Story of the week:</strong> {{ latest.story_title }}</p>{% endif %}
+    <div class="cta-row" style="margin-top:26px"><a class="btn btn-gold" href="{{ latest_url }}">Read the full issue</a></div>
+  </div>
+  {% if latest.signals %}
+  <div>
+    <p class="list-head">This week's top signals</p>
+    <ol>{% for s in latest.signals %}<li>{{ s }}</li>{% endfor %}</ol>
+  </div>
+  {% endif %}
+</div></section>
+{% endif %}
+
+<section id="recent"><div class="wrap">
+  <div class="sec-head"><h2>Recent issues</h2><p>Newest first</p></div>
+  {% if latest %}
+    {% assign next_ts = latest.date | date: "%s" | plus: 604800 %}
+    {% assign next_no = latest.issue | plus: 1 | prepend: '0' | slice: -2, 2 %}
+{% assign now_ts = site.time | date: "%s" | plus: 0 %}
+{% if next_ts > now_ts %}
+    <div class="issue-row pending">
+      <span class="no">{{ next_no }}</span>
+      <span class="t">Distilling now <span class="dots"><i></i><i></i><i></i></span></span>
+      <span class="d">{{ next_ts | date: "%b %-d, %Y" }}</span>
+    </div>
+{% endif %}
+  {% endif %}
+  {% for p in site.posts limit:6 %}
+    <a class="issue-row" href="{{ p.url | relative_url }}">
+      <span class="no">{{ p.issue | prepend: '0' | slice: -2, 2 }}</span>
+      <span class="t">{{ p.title }}{% if forloop.first %} <span class="chip c-launch now">Latest</span>{% endif %}</span>
+      <span class="d">{{ p.date | date: "%b %-d, %Y" }}</span>
+    </a>
+  {% endfor %}
+  <a class="see-all" href="{{ '/archive/' | relative_url }}">See every issue in the archive</a>
+</div></section>
+
+{% include collection.html %}
+{% include subscribe.html %}

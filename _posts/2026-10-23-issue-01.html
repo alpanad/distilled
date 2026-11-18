@@ -1,0 +1,243 @@
+---
+title: "Digit 5, and robots that check their own work"
+issue: 1
+date: 2026-10-23 09:00:00 +0530
+description: "Agility launches Digit 5, VLA policies learn to spot their own failures, and world models get trained for policies instead of pixels."
+one_line: "Robots are learning to check their own work, and world models are being trained to help policies rather than paint pixels."
+story_title: "Agility launches Digit 5, a humanoid built for 23 kg industrial lifts"
+signals:
+  - "Robot policies are learning to tell when they've succeeded or failed"
+  - "World models are being trained to help robots act, not to make pretty video"
+  - "Humanoids get better human motion to learn from"
+ticker:
+  - VLA reliability
+  - World models for policies
+  - Digit 5 launch
+  - Humanoid motion data
+  - Tactile sensing
+  - Rivian buys Third Dimension
+  - Tesla Cybercab expansion
+  - Swarm control
+  - "Weekend trial: SmolVLA"
+# Shown in "The collection" preview. Add the same entries to the awesome list README.
+awesome_added:
+  - { name: "Progress Probes (P2)", note: "failure detection, no outside model" }
+  - { name: "Echo", note: "task status predicted with actions" }
+  - { name: "DRILL", note: "world models trained to improve policies" }
+  - { name: "DeXplicit", note: "explicit hand and object state" }
+  - { name: "OpenTac", note: "open 3D tactile sensing" }
+  - { name: "SmolVLA", tag: "weekend trial", note: "compact open VLA" }
+---
+<!-- STORY OF THE WEEK ────────────────────────── -->
+<section class="story" id="story"><div class="wrap">
+  <div>
+    <span class="tag">Story of the week</span>
+    <h2>Agility launches Digit 5, a humanoid built for 23&nbsp;kg industrial lifts</h2>
+    <p>Agility is pitching Digit 5 around the economics of warehouse work: lifting standard 23&nbsp;kg bins, running longer on a new battery, and built to be deployed in the tens of thousands.</p>
+    <p><strong>Why it matters:</strong> most humanoids are still demos. A product spec written around a real job and a real unit count is the clearest sign yet of the move from prototype to business.</p>
+    <p class="src">Agility Robotics, reported by <a href="TODO-LINK">IEEE Spectrum</a></p>
+  </div>
+  <div class="track-card" data-reveal>
+    <h3>Where Digit 5 really is</h3>
+    <p class="sub">Launched, with scale still a plan rather than a fact.</p>
+    <div class="rail"><div class="plan"></div><div class="fill"></div><div class="marker"></div></div>
+    <div class="stops"><span>Research</span><span>Pilot</span><span>Launch</span><span>At scale</span></div>
+    <div class="chips"><span class="chip c-launch">Commercial launch</span><span class="chip c-watch">Monitor closely</span></div>
+  </div>
+</div></section>
+
+<!-- NUMBERS ──────────────────────────────────── -->
+<section id="numbers"><div class="wrap">
+  <p class="oneline">Robots are learning to check their own work, and world models are being trained to help policies rather than paint pixels.</p>
+  <div class="stats" data-reveal>
+    <div class="stat"><div class="n" data-count="29">0</div><div class="l">items analyzed: 23 preprints, 5 news stories, 1 white paper</div></div>
+    <div class="stat"><div class="n"><span data-count="2">0</span> <small>of 29</small></div>
+      <div class="split" aria-hidden="true"><i style="--w:93.1%;background:#7F77DD"></i><i style="--w:3.45%;background:#EF9F27"></i><i style="--w:3.45%;background:#1D9E75"></i></div>
+      <div class="l">ready for real use: 1 pilot, 1 commercial launch</div></div>
+    <div class="stat"><div class="n" data-count="8">0</div><div class="l">items touched embodied AI, the busiest topic</div></div>
+    <div class="stat"><div class="n" data-count="3">0</div><div class="l">papers on robots knowing when they've failed</div></div>
+  </div>
+</div></section>
+
+<!-- SIGNALS ──────────────────────────────────── -->
+<section id="signals" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Top signals</h2><p>Ranked by how much they change what you'd build</p></div>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">1</div>
+    <div>
+      <h3>Robot policies are learning to tell when they've succeeded or failed</h3>
+      <p class="why"><strong>Why it matters:</strong> a robot that can't tell it has failed needs a human watching. Self-monitoring is one of the last blockers between a good demo and an unattended deployment.</p>
+      <p class="detail">P2 adds lightweight probes that flag failures without any outside model. Echo has the policy predict task status alongside its actions, so it can stop or recover on its own. FastHarness still uses a large model as reviewer, but learns when to call it.</p>
+      <div class="foot"><span class="papers">P2, Echo, FastHarness</span><span class="chip c-research">Research</span><span class="chip c-watch">Monitor closely</span></div>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">2</div>
+    <div>
+      <h3>World models are being trained to help robots act, not to make pretty video</h3>
+      <p class="why"><strong>Why it matters:</strong> pixel-perfect prediction is expensive and isn't what a robot needs. Models that track physical state directly could make training in simulation cheaper and more useful.</p>
+      <p class="detail">DRILL trains world models on how much they improve a policy. DeXplicit makes hand and object state explicit. On the industry side, Rivian bought world-model startup Third Dimension for its self-driving simulator.</p>
+      <div class="foot"><span class="papers">DRILL, DeXplicit, Rivian and Third Dimension</span><span class="chip c-research">Research</span><span class="chip c-watch">Monitor closely</span></div>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">3</div>
+    <div>
+      <h3>Humanoids get better human motion to learn from</h3>
+      <p class="why"><strong>Why it matters:</strong> humanoid progress is limited by training data more than hardware. A precise, large motion dataset that transfers to a real robot is a reusable asset for the whole field.</p>
+      <p class="detail">The HiPHI benchmark captures high-precision human motion and object interaction, and policies trained on it ran on a real humanoid. A separate white paper splits motion planning from tracking for more athletic movement.</p>
+      <div class="foot"><span class="papers">HiPHI, Learning to Play Like a Pro</span><span class="chip c-research">Research</span></div>
+    </div>
+  </article>
+</div></section>
+
+<!-- WEEKEND TRIAL ────────────────────────────── -->
+<section id="trial" style="padding-top:0"><div class="wrap">
+  <div class="trial">
+    <div>
+      <span class="chip c-try">Weekend trial</span>
+      <h3>Run a small vision-language-action model on your own machine</h3>
+      <p>SmolVLA-MoE builds on SmolVLA, an open, compact VLA model from Hugging Face's LeRobot project. The base model is small enough to experiment with on a single consumer GPU.</p>
+      <ol class="steps">
+        <li><label><input type="checkbox"><span>Install <a href="https://github.com/huggingface/lerobot">LeRobot</a> and load the pretrained SmolVLA model.</span></label></li>
+        <li><label><input type="checkbox"><span>Run it on one of the bundled simulated manipulation tasks.</span></label></li>
+        <li><label><input type="checkbox"><span>Read the SmolVLA-MoE paper to see how splitting the action expert changes multi-task behavior.</span></label></li>
+      </ol>
+      <p class="progress-note" id="trial-note" role="status"></p>
+      <p class="note">Check the paper's page for whether the MoE variant's code is released. If not, the base SmolVLA is the hands-on part.</p>
+    </div>
+    <div class="dropper" aria-hidden="true">
+      <svg viewBox="0 0 220 220">
+        <path d="M60 30H160" stroke="#5DCAA5" stroke-width="10" stroke-linecap="round"/>
+        <path d="M60 30H160" stroke="#0B1020" stroke-width="5" stroke-linecap="round"/>
+        <path d="M110 34C106 40 106 44 110 44C114 44 114 40 110 34Z" fill="#FAC775"/>
+        <g class="falling"><path d="M110 52C101 64 101 74 110 74C119 74 119 64 110 52Z" fill="#FAC775"/><ellipse cx="107" cy="65" rx="2" ry="3.6" fill="#fff" opacity=".8"/></g>
+        <ellipse cx="110" cy="196" rx="70" ry="12" fill="none" stroke="#EF9F27" stroke-opacity=".35" stroke-width="1.5"/>
+        <ellipse class="ripple" cx="110" cy="188" rx="40" ry="8" fill="none" stroke="#EF9F27" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+</div></section>
+
+<!-- RADAR ────────────────────────────────────── -->
+<section id="radar" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Industry radar</h2><p>Closer to the edge means closer to real use</p></div>
+  <div class="radar-grid">
+    <div class="scope">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Maturity scope: Warp Science and Rivian sit in the research ring, Tesla Cybercab in the pilot ring, and Agility Digit 5 in the launch ring.">
+        <defs>
+          <radialGradient id="sweepFill" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 150) scale(140)">
+            <stop offset="0" stop-color="#5DCAA5" stop-opacity=".0"/><stop offset="1" stop-color="#5DCAA5" stop-opacity=".28"/>
+          </radialGradient>
+        </defs>
+        <g fill="none" stroke="rgba(175,169,236,.22)">
+          <circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="138"/>
+          <line x1="150" y1="12" x2="150" y2="288"/><line x1="12" y1="150" x2="288" y2="150"/>
+        </g>
+        <text class="ring-label" x="154" y="110">Research</text>
+        <text class="ring-label" x="154" y="64">Pilot</text>
+        <text class="ring-label" x="154" y="20">Launch</text>
+        <g id="sweep"><path d="M150 150L288 150A138 138 0 0 0 255.7 61.3Z" fill="url(#sweepFill)"/><line x1="150" y1="150" x2="288" y2="150" stroke="#5DCAA5" stroke-width="1.5"/></g>
+        <g class="blip" data-key="warp" data-a="205" data-r="30"><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/><text class="blip-label" x="10" y="-8">Warp Science</text></g>
+        <g class="blip" data-key="rivian" data-a="315" data-r="36"><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/><text class="blip-label" x="10" y="-8">Rivian</text></g>
+        <g class="blip" data-key="tesla" data-a="35" data-r="76"><circle class="halo" r="14" fill="#EF9F27" opacity="0"/><circle class="core" r="5" fill="#EF9F27"/><text class="blip-label" x="-30" y="20">Tesla</text></g>
+        <g class="blip" data-key="agility" data-a="140" data-r="122"><circle class="halo" r="14" fill="#5DCAA5" opacity="0"/><circle class="core" r="5" fill="#5DCAA5"/><text class="blip-label" x="10" y="-8">Agility</text></g>
+        <circle cx="150" cy="150" r="3" fill="#5DCAA5"/>
+      </svg>
+    </div>
+    <div class="cos">
+      <div class="co" data-key="agility">
+        <div class="top"><span class="name">Agility Robotics launches Digit 5</span><span class="chip c-launch">Commercial launch</span></div>
+        <p>Industrial humanoid built for 23&nbsp;kg bin handling.</p>
+        <p class="watch"><strong>Watch for</strong> named customers and units actually deployed.</p>
+      </div>
+      <div class="co" data-key="tesla">
+        <div class="top"><span class="name">Tesla expands Cybercab</span><span class="chip c-pilot">Pilot</span></div>
+        <p>Robotaxi service heading to more U.S. cities this year.</p>
+        <p class="watch"><strong>Watch for</strong> ride volumes, which Tesla hasn't disclosed.</p>
+      </div>
+      <div class="co" data-key="rivian">
+        <div class="top"><span class="name">Rivian acquires Third Dimension</span><span class="chip c-research">R&amp;D</span></div>
+        <p>World-model startup folded into Rivian's self-driving simulation stack.</p>
+        <p class="watch"><strong>Watch for</strong> simulation gains showing up in driver-assist releases.</p>
+      </div>
+      <div class="co" data-key="warp">
+        <div class="top"><span class="name">Warp Science launches</span><span class="chip c-research">Early stage</span></div>
+        <p>Automating wet labs, using sensor gloves on human chemists to collect training data.</p>
+        <p class="watch"><strong>Watch for</strong> a first lab partner and a full protocol run by robot.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESEARCH ─────────────────────────────────── -->
+<section id="research" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>All research, by theme</h2><p>Every paper we read this week</p></div>
+  <div class="filters" role="group" aria-label="Filter research by theme">
+    <button aria-pressed="true" data-f="all">All 25</button>
+    <button aria-pressed="false" data-f="rel">Reliability</button>
+    <button aria-pressed="false" data-f="wm">World models</button>
+    <button aria-pressed="false" data-f="man">Manipulation</button>
+    <button aria-pressed="false" data-f="hum">Humanoids</button>
+    <button aria-pressed="false" data-f="multi">Multi-robot</button>
+    <button aria-pressed="false" data-f="per">Perception and planning</button>
+  </div>
+  <div class="themes">
+    <div class="theme" data-t="rel"><h3>Reliability and evaluation <small>5</small></h3>
+      <a class="paper" href="TODO-LINK"><b>Progress Probes (P2)</b><span>Flags VLA failures without an outside model</span></a>
+      <a class="paper" href="TODO-LINK"><b>Echo</b><span>Policy predicts task status alongside its actions</span></a>
+      <a class="paper" href="TODO-LINK"><b>FastHarness</b><span>Learns when to call a large-model reviewer</span></a>
+      <a class="paper" href="TODO-LINK"><b>Sensorimotor Alignment</b><span>A cheap offline proxy for policy success</span></a>
+      <a class="paper" href="TODO-LINK"><b>Dual Exam</b><span>Tests agents and world models separately</span></a>
+    </div>
+    <div class="theme" data-t="wm"><h3>World models <small>4</small></h3>
+      <a class="paper" href="TODO-LINK"><b>DRILL</b><span>World models trained to improve policies</span></a>
+      <a class="paper" href="TODO-LINK"><b>DeXplicit</b><span>Explicit hand and object state for dexterity</span></a>
+      <a class="paper" href="TODO-LINK"><b>DiffDreamer</b><span>World model plus differentiable sim for drone racing</span></a>
+      <a class="paper" href="TODO-LINK"><b>An Introduction to World Models</b><span>A taxonomy of what "world model" means</span></a>
+    </div>
+    <div class="theme" data-t="man"><h3>Manipulation and touch <small>4</small></h3>
+      <a class="paper" href="TODO-LINK"><b>OpenTac</b><span>Open, customizable 3D tactile skin</span></a>
+      <a class="paper" href="TODO-LINK"><b>SmolVLA-MoE</b><span>Mixture-of-experts for small multi-task VLAs</span></a>
+      <a class="paper" href="TODO-LINK"><b>FocusVLA</b><span>Picks the most useful camera view per step</span></a>
+      <a class="paper" href="TODO-LINK"><b>State-to-vision distillation</b><span>Vision policies for laparoscopic surgery</span></a>
+    </div>
+    <div class="theme" data-t="hum"><h3>Humanoids and motion <small>3</small></h3>
+      <a class="paper" href="TODO-LINK"><b>HiPHI</b><span>High-precision human motion dataset</span></a>
+      <a class="paper" href="TODO-LINK"><b>Attention-based contacts</b><span>Whole-body coordination on rough terrain</span></a>
+      <a class="paper" href="TODO-LINK"><b>Learning to Play Like a Pro</b><span>Separate planning and tracking for athletic motion</span></a>
+    </div>
+    <div class="theme" data-t="multi"><h3>Multi-robot and swarms <small>4</small></h3>
+      <a class="paper" href="TODO-LINK"><b>Probabilistic energy modeling</b><span>One representation for many swarm missions</span></a>
+      <a class="paper" href="TODO-LINK"><b>Dispersive Tree Agreements</b><span>Decentralized real-time coordination</span></a>
+      <a class="paper" href="TODO-LINK"><b>Harmonic functions via root locus</b><span>Coordinated paths around obstacles</span></a>
+      <a class="paper" href="TODO-LINK"><b>Cooperative orbital transport</b><span>Spacecraft swarms moving a shared payload</span></a>
+    </div>
+    <div class="theme" data-t="per"><h3>Perception, planning and deployment <small>5</small></h3>
+      <a class="paper" href="TODO-LINK"><b>Point-level semantic mapping</b><span>Maps that update in changing scenes</span></a>
+      <a class="paper" href="TODO-LINK"><b>SCOPE</b><span>LLM-corrected scene graphs for long-horizon planning</span></a>
+      <a class="paper" href="TODO-LINK"><b>CoHelix</b><span>Propeller speed tracking from event cameras</span></a>
+      <a class="paper" href="TODO-LINK"><b>Multi-tool selection</b><span>Routing spoken commands to robot skills</span></a>
+      <a class="paper" href="TODO-LINK"><b>Robots in aged care</b><span>A review of real-world deployment challenges</span></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- PULSE ────────────────────────────────────── -->
+<section id="pulse" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Topic pulse</h2><p>How many of this week's 29 items touched each area</p></div>
+  <div class="bars" data-reveal>
+    <div class="bar"><span>Embodied AI</span><div class="t"><div class="f" style="--w:100%"></div></div><span class="n">8</span></div>
+    <div class="bar"><span>Perception</span><div class="t"><div class="f" style="--w:87.5%"></div></div><span class="n">7</span></div>
+    <div class="bar"><span>VLA models</span><div class="t"><div class="f" style="--w:75%"></div></div><span class="n">6</span></div>
+    <div class="bar"><span>RL for robotics</span><div class="t"><div class="f" style="--w:75%"></div></div><span class="n">6</span></div>
+    <div class="bar"><span>World models</span><div class="t"><div class="f" style="--w:75%"></div></div><span class="n">6</span></div>
+    <div class="bar"><span>Humanoids</span><div class="t"><div class="f" style="--w:62.5%"></div></div><span class="n">5</span></div>
+    <div class="bar"><span>Dexterous manipulation</span><div class="t"><div class="f" style="--w:62.5%"></div></div><span class="n">5</span></div>
+    <div class="bar"><span>Multi-robot</span><div class="t"><div class="f" style="--w:50%"></div></div><span class="n">4</span></div>
+  </div>
+</div></section>
+

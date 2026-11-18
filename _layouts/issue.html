@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% capture kicker %}Issue {{ page.issue | prepend: '0' | slice: -2, 2 }}, {{ page.date | date: "%b %-d, %Y" }}{% endcapture %}
+{% include lab-hero.html kicker=kicker lede=page.one_line cta_href="#story" cta_label="Start reading" %}
+{% include ticker.html topics=page.ticker %}
+
+{{ content }}
+
+<section id="issue-nav" style="padding-top:0"><div class="wrap">
+  {% include pager.html %}
+</div></section>
+
+{% include collection.html %}
+{% include subscribe.html %}

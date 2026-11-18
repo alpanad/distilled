@@ -1,0 +1,19 @@
+<section class="close" id="join"><div class="wrap">
+  <div>
+    <h2>One page of signal, every {{ site.send_day }}</h2>
+    <p>Technology is changing rapidly, and it's hard to find the true signals amid the noise and hype. DISTILLED analyzes the major tech coverage platforms, tells you how mature each solution is, what to monitor closely, and what could be your weekend trial.</p>
+    <div class="legend">
+      <span class="chip c-research">Research</span><span class="chip c-pilot">Pilot</span><span class="chip c-launch">Commercial launch</span><span class="chip c-watch">Monitor closely</span><span class="chip c-try">Weekend trial</span>
+    </div>
+  </div>
+  <div>
+    <form class="sub" {% if site.subscribe.action != "" %}action="{{ site.subscribe.action }}" method="post" target="_blank"{% endif %} novalidate
+          data-fallback="Email sign-up opens soon.{% if site.linkedin_url != '' %} Follow DISTILLED on LinkedIn to get the next issue.{% endif %}">
+      <input type="email" name="{{ site.subscribe.field | default: 'email' }}" placeholder="you@company.com" aria-label="Email address" required>
+      {% for h in site.subscribe.hidden %}<input type="hidden" name="{{ h[0] }}" value="{{ h[1] }}">{% endfor %}
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+    <p class="note" role="status"></p>
+    {% if site.linkedin_url != "" %}<p class="note"><a href="{{ site.linkedin_url }}">Or follow on LinkedIn</a></p>{% endif %}
+  </div>
+</div></section>

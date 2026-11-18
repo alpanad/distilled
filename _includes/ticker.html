@@ -1,0 +1,2 @@
+{% assign items = include.topics | default: site.ticker %}
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="track">{% for t in items %}<span>{{ t }}<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span>{% endfor %}</div></div>

@@ -1,0 +1,42 @@
+---
+layout: page
+title: Archive
+description: Every issue, newest first. Jump to a month, or scroll back through the years.
+permalink: /archive/
+---
+{% assign latest = site.posts.first %}
+{% if latest %}
+  {% assign by_month = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
+  <nav class="jump" aria-label="Jump to month">
+    {% for m in by_month %}<a href="#m-{{ m.name }}">{{ m.items.first.date | date: "%b %Y" }}</a>{% endfor %}
+  </nav>
+
+  {% assign next_ts = latest.date | date: "%s" | plus: 604800 %}
+  {% assign next_no = latest.issue | plus: 1 | prepend: '0' | slice: -2, 2 %}
+{% assign now_ts = site.time | date: "%s" | plus: 0 %}
+{% if next_ts > now_ts %}
+  <div class="issue-row pending">
+    <span class="no">{{ next_no }}</span>
+    <span class="t">Distilling now <span class="dots"><i></i><i></i><i></i></span></span>
+    <span class="d">{{ next_ts | date: "%b %-d, %Y" }}</span>
+  </div>
+{% endif %}
+
+  {% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+  {% for y in by_year %}
+    <h2 class="year">{{ y.name }}</h2>
+    {% assign months = y.items | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
+    {% for m in months %}
+      <h3 class="month" id="m-{{ m.name }}">{{ m.items.first.date | date: "%B" }}</h3>
+      {% for p in m.items %}
+        <a class="issue-row" href="{{ p.url | relative_url }}">
+          <span class="no">{{ p.issue | prepend: '0' | slice: -2, 2 }}</span>
+          <span class="t">{{ p.title }}</span>
+          <span class="d">{{ p.date | date: "%b %-d, %Y" }}</span>
+        </a>
+      {% endfor %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  <p>The first issue is on its way. Subscribe below to get it the day it's published.</p>
+{% endif %}

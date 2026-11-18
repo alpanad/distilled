@@ -1,0 +1,74 @@
+# ─────────────────────────────────────────────────────────
+# DISTILLED site settings
+# Author: Alpana
+# After editing, keep the indentation exactly as it is: YAML is strict.
+# ─────────────────────────────────────────────────────────
+
+title: DISTILLED
+tagline: "Digest empowered by AI, meant for humans"   # the hero adds the final full stop
+description: "A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page."
+author: Alpana
+lang: en
+timezone: Asia/Kolkata
+send_day: Friday
+
+# Web address. For a project site at https://alpanad.github.io/distilled/
+# url is the host, baseurl is the repository name with a leading slash.
+# With a custom domain, set url to "https://yourdomain.com" and baseurl to "".
+url: "https://alpanad.github.io"
+baseurl: "/distilled"
+
+# Links shown across the site
+awesome_url: "https://github.com/alpanad/awesome-physical-ai"
+linkedin_url: ""      # e.g. "https://www.linkedin.com/newsletters/..." (leave empty to hide)
+
+# Email sign-up. While action is empty the form shows a friendly "opens soon" note.
+# See LAUNCH_GUIDE.md, Step 4.
+subscribe:
+  action: ""          # e.g. "https://buttondown.com/api/emails/embed-subscribe/YOUR-NEWSLETTER-NAME"
+  field: email
+  hidden: { embed: 1 }
+
+# Scrolling topics used when a page has none of its own (the home page before the first issue)
+ticker:
+  - Physical AI
+  - Humanoids
+  - World models
+  - Vision-language-action models
+  - Tactile sensing
+  - Robot learning
+  - Weekend trials
+
+# Issues live at /physical-ai/YEAR/MONTH/issue-NN/
+# The first category in an issue's front matter becomes the first part of its address.
+permalink: /:categories/:year/:month/:title/
+
+defaults:
+  - scope: { path: "", type: "posts" }
+    values:
+      layout: issue
+      categories: [physical-ai]
+  - scope: { path: "" }
+    values:
+      image: /assets/img/og-image.jpg   # link-preview picture (LinkedIn, X, Slack...)
+
+twitter:
+  card: summary_large_image
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+feed:
+  path: feed.xml
+
+# Files that live in the repository but should not be published as web pages
+exclude:
+  - README.md
+  - LAUNCH_GUIDE.md
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - "*.gemspec"
