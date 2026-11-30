@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>DISTILLED Physical AI: Humanoids in Retail, Data for World Models, and Robotics Security | DISTILLED</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="DISTILLED Physical AI: Humanoids in Retail, Data for World Models, and Robotics Security" />
+<meta name="author" content="Alpana Dubey" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="This week’s issue highlights the practical deployment of humanoid robots in retail, significant investments in real-world data collection for robotics, and crucial discussions around the security of physical AI systems. We also explore advancements in agentic robot control, the physical reasoning capabilities of world models, and a range of cutting-edge research in embodied AI, dexterous manipulation, and multi-robot systems." />
+<meta name="twitter:description" property="og:description" content="This week’s issue highlights the practical deployment of humanoid robots in retail, significant investments in real-world data collection for robotics, and crucial discussions around the security of physical AI systems. We also explore advancements in agentic robot control, the physical reasoning capabilities of world models, and a range of cutting-edge research in embodied AI, dexterous manipulation, and multi-robot systems." />
+<link rel="canonical" href="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-04/" />
+<meta property="og:url" content="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-04/" />
+<meta property="og:site_name" content="DISTILLED" />
+<meta property="og:image" content="https://alpanad.github.io/distilled/assets/img/og-image.jpg" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-11-28T09:00:00+05:30" />
+<meta property="article:modified_time" content="2026-11-28T09:00:00+05:30" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://alpanad.github.io/distilled/assets/img/og-image.jpg" />
+<meta name="twitter:title" content="DISTILLED Physical AI: Humanoids in Retail, Data for World Models, and Robotics Security" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Alpana Dubey" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Alpana Dubey"},"dateModified":"2026-11-28T09:00:00+05:30","datePublished":"2026-11-28T09:00:00+05:30","description":"This week’s issue highlights the practical deployment of humanoid robots in retail, significant investments in real-world data collection for robotics, and crucial discussions around the security of physical AI systems. We also explore advancements in agentic robot control, the physical reasoning capabilities of world models, and a range of cutting-edge research in embodied AI, dexterous manipulation, and multi-robot systems.","headline":"DISTILLED Physical AI: Humanoids in Retail, Data for World Models, and Robotics Security","image":"https://alpanad.github.io/distilled/assets/img/og-image.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://alpanad.github.io/distilled/physical-ai/2026/11/issue-04/"},"url":"https://alpanad.github.io/distilled/physical-ai/2026/11/issue-04/"}</script>
+<!-- End Jekyll SEO tag -->
+
+<link type="application/atom+xml" rel="alternate" href="https://alpanad.github.io/distilled/feed.xml" title="DISTILLED" />
+<link rel="icon" href="/distilled/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/distilled/assets/css/distilled.css">
+<noscript><style>.rail .fill{width:var(--pos,66.6%)}.rail .marker{left:var(--pos,66.6%)}.split i,.bar .f{width:var(--w)}.paper::after,.issue-row::after{transform:scaleX(1)}.readme .line{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header id="masthead">
+  <a class="brand" href="/distilled/" aria-label="DISTILLED home">
+    <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M13 1L24.3 7.5V20.5L13 27L1.7 20.5V7.5Z" fill="#100D33" stroke="#5DCAA5" stroke-width="1.6"/><path d="M13 7C8.5 13 8.5 18.5 13 18.5C17.5 18.5 17.5 13 13 7Z" fill="#FAC775"/></svg>
+    DISTILLED
+  </a>
+  <nav aria-label="Main">
+    
+      <a href="#story">Story</a>
+      <a href="#signals">Signals</a>
+      <a href="#radar">Radar</a>
+      <a href="#research">Research</a>
+      <a href="/distilled/archive/">Archive</a>
+    
+  </nav>
+  <span class="issue-tag">Physical AI, weekly</span>
+</header>
+
+<main>
+
+
+<div class="hero" id="top">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="kicker"><span class="pulse"></span>Issue 04, Nov 28, 2026</p>
+      <h1 class="title" aria-label="DISTILLED"><span style="--i:0">D</span><span style="--i:1">I</span><span style="--i:2">S</span><span style="--i:3">T</span><span style="--i:4">I</span><span style="--i:5">L</span><span style="--i:6">L</span><span style="--i:7">E</span><span style="--i:8">D</span></h1>
+      <div class="underline"></div>
+      <p class="tagline">Digest empowered by AI, meant for humans.</p>
+      <p class="lede">Humanoid robots deployed in convenience stores, big investments in robotics data, and pressing security concerns for Physical AI.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#story">Start reading</a>
+        <a class="btn btn-ghost" href="#join">Choose your frequency</a>
+      </div>
+      <div class="readout">
+        <span>signals distilled <b id="distilled">0</b></span>
+        <span class="hint"><span class="hint-mouse">Move your pointer through the lab</span><span class="hint-touch">Tap or drag across the lab</span></span>
+      </div>
+    </div>
+    <div></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</div>
+
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="track"><span>AGIBOT<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>BDX<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>HUMN<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>AGLR<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>RPT<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>INTC<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>GOOG<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>NVDA<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>META<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>VICN<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span></div></div>
+
+
+<!-- STORY OF THE WEEK -->
+<section class="story" id="story"><div class="wrap">
+  <div>
+    <span class="tag">Story of the week</span>
+    <h2>AGIBOT G2 Humanoid Robots Complete 1,730 Tasks in Shanghai Convenience Store Trial</h2>
+    <p>Six AGIBOT G2 humanoid robots participated in a 24-hour trial at a Shanghai convenience store, successfully completing 1,730 tasks. Four of the six robots passed a performance assessment, showcasing their capabilities in customer service, retail operations, and embodied AI in a real-world commercial setting.</p>
+    <p>This trial represents a significant step for humanoid robots in practical commercial deployment, moving beyond controlled lab environments or heavy industrial settings. The diverse tasks completed suggest a growing versatility in semi-structured retail environments, offering a glimpse into the future of automated customer interaction and store management.</p>
+    <p><strong>Why it matters:</strong> This trial signifies a tangible advancement in the commercial readiness and practical application of humanoid robots. It demonstrates their ability to perform a wide array of tasks in a public-facing retail environment, which often involves complex interactions and dynamic conditions. The success of this trial provides strong evidence for the increasing maturity of embodied AI in addressing real-world service industry needs.</p>
+    <p class="src">AGIBOT, reported by <a href="https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/">The Robot Report</a></p>
+  </div>
+  <div class="track-wrap">
+    <div class="track-card" data-reveal style="--pos:33.3%">
+      <h3>Humanoids in Commercial Retail</h3>
+      <p class="sub">Trial Successfully Completed</p>
+      <div class="rail"><div class="plan"></div><div class="fill"></div><div class="marker"></div></div>
+      <div class="stops"><span>Research</span><span>Pilot</span><span>Launch</span><span>At scale</span></div>
+    </div>
+    <div class="track-highlights">
+      <span class="chip c-launch">Pilot Phase</span>
+      <span class="chip c-watch">Key Milestone</span>
+    </div>
+  </div>
+</div></section>
+
+<!-- NUMBERS -->
+<section id="numbers"><div class="wrap">
+  <h2 class="oneline-heading">This week in a nutshell</h2>
+  <p class="oneline">Humanoid robots deployed in convenience stores, big investments in robotics data, and pressing security concerns for Physical AI.</p>
+  <div class="stats" data-reveal>
+    <div class="stat"><div class="n" data-count="71">0</div><div class="l">items analyzed: 57 preprints, 14 news stories, 0 white papers</div></div>
+    <div class="stat"><div class="n"><span data-count="9">0</span> <small>of 71</small></div>
+      <div class="split" aria-hidden="true"><i style="--w:12.68%;background:#7F77DD"></i><i style="--w:5.63%;background:#EF9F27"></i><i style="--w:7.04%;background:#1D9E75"></i></div>
+      <div class="l">ready for real use: 4 pilots, 5 launches</div></div>
+    <div class="stat"><div class="n" data-count="23">0</div><div class="l">items touched Embodied AI, the busiest topic</div></div>
+    <div class="stat"><div class="n" data-count="19">0</div><div class="l">papers on Embodied AI</div></div>
+  </div>
+</div></section>
+
+<!-- SIGNALS -->
+<section id="signals" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Top signals</h2><p>Ranked by how much they change what you'd build</p></div>
+  <article class="signal">
+    <div class="rank" aria-hidden="true">1</div>
+    <div class="copy">
+      <h3>Humyn Labs Raises $47M to Boost Real-World Robotics Data Collection</h3>
+      <p class="detail">Humyn Labs has secured $47 million to focus on collecting real-world operational data specifically for frontier AI labs, robotics companies, and developers of world models. This initiative aims to bridge the current manufacturing data gap that often hinders reliable autonomous robot decision-making.</p>
+      <p class="why"><strong>Why it matters:</strong> The availability of high-quality, real-world data is a bottleneck for advancing physical AI, especially for developing robust world models. This significant funding indicates growing recognition of this need and investment in solutions.</p>
+      <div class="foot"><span class="chip c-research">Early stage</span><span class="chip c-watch">Monitor closely</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/">Humyn Labs raises $47M to collect real-world data for robotics</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">2</div>
+    <div class="copy">
+      <h3>Boston Dynamics’ Atlas Humanoid Robot Begins First Non-Automotive Trial</h3>
+      <p class="detail">Boston Dynamics&#x27; Atlas humanoid robot is set to undergo its inaugural trials outside the automotive sector at a major semiconductor manufacturer in early 2027. This move signifies an expansion of application domains for advanced humanoids.</p>
+      <p class="why"><strong>Why it matters:</strong> Expanding humanoid robot trials beyond automotive manufacturing demonstrates increasing confidence in their versatility and maturity for diverse industrial applications, signaling broader adoption potential.</p>
+      <div class="foot"><span class="chip c-pilot">Pilot</span><span class="chip c-watch">Monitor closely</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/">Boston Dynamics’ Atlas humanoid lands first non-automotive trial</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">3</div>
+    <div class="copy">
+      <h3>28 Zero-Day Vulnerabilities Found in Physical AI Ecosystem</h3>
+      <p class="detail">VicOne, utilizing AI-assisted research, identified 28 zero-day security vulnerabilities within the Physical AI ecosystem, including projects developed by major tech companies like Google, NVIDIA, and Meta. These findings underscore potential risks in tools used for training, simulation, testing, and operating robots.</p>
+      <p class="why"><strong>Why it matters:</strong> As physical AI systems become more prevalent, their security is paramount. The discovery of numerous zero-day vulnerabilities highlights an urgent need for robust cybersecurity practices and research in the field.</p>
+      <div class="foot"><span class="chip c-launch">At scale</span><span class="chip c-watch">Monitor closely</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security">28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">4</div>
+    <div class="copy">
+      <h3>Research Focuses on Efficient Agentic Robot Control for Long-Horizon Tasks</h3>
+      <p class="detail">A new framework, RoC (Reasoning on Call), coordinates a low-level policy with a high-level reasoning agent through an online task-state monitor. This approach aims to reduce the frequent model calls that incur substantial latency and token costs in long-horizon robot manipulation, improving task success by 24.0 percentage points and reducing token consumption by 65.3% on RMBench.</p>
+      <p class="why"><strong>Why it matters:</strong> Long-horizon tasks require efficient robot control to minimize latency and computational costs. Advances in agentic control frameworks are critical for practical and scalable deployment of intelligent robots.</p>
+      <div class="foot"><span class="chip c-research">Research</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2611.26341v1">Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">5</div>
+    <div class="copy">
+      <h3>Video World Models Show Evidence of Learning Physical Laws Without Explicit Physics Loss</h3>
+      <p class="detail">Research probing learned dynamics in video world models through nonlinear forced response suggests that some models can learn physical laws, including linear and higher-order dynamics like resonance, without explicit physics loss functions. This implies capabilities beyond merely replaying training videos.</p>
+      <p class="why"><strong>Why it matters:</strong> Understanding if and how world models learn fundamental physical principles is key to building more robust, generalizable, and less data-hungry physical AI systems. This research suggests promising implicit learning capabilities.</p>
+      <div class="foot"><span class="chip c-research">Research</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2611.25626v1">Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response</a></p>
+    </div>
+  </article>
+</div></section>
+
+<!-- RADAR -->
+<section id="radar" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Industry radar</h2><p>Closer to the edge means closer to real use</p></div>
+  <div class="radar-grid">
+    <div class="scope">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Maturity scope">
+        <defs>
+          <radialGradient id="sweepFill" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 150) scale(140)">
+            <stop offset="0" stop-color="#5DCAA5" stop-opacity=".0"/><stop offset="1" stop-color="#5DCAA5" stop-opacity=".28"/>
+          </radialGradient>
+        </defs>
+        <g fill="none" stroke="rgba(175,169,236,.22)"><circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="138"/><line x1="150" y1="12" x2="150" y2="288"/><line x1="12" y1="150" x2="288" y2="150"/></g>
+        <text class="ring-label" x="154" y="110">Research</text><text class="ring-label" x="154" y="64">Pilot</text><text class="ring-label" x="154" y="20">Launch</text>
+        <g id="sweep"><path d="M150 150L288 150A138 138 0 0 0 255.7 61.3Z" fill="url(#sweepFill)"/><line x1="150" y1="150" x2="288" y2="150" stroke="#5DCAA5" stroke-width="1.5"/></g>
+        <g class="blip" data-key="humanoids-retail" data-a="10" data-r="76"><title>Humanoids in Retail</title><circle class="halo" r="14" fill="#EF9F27" opacity="0"/><circle class="core" r="5" fill="#EF9F27"/></g>
+        <g class="blip" data-key="real-world-data-collection" data-a="300" data-r="30"><title>Real-World Data Collection for Robotics</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="robotics-cybersecurity" data-a="180" data-r="122"><title>Robotics Cybersecurity</title><circle class="halo" r="14" fill="#5DCAA5" opacity="0"/><circle class="core" r="5" fill="#5DCAA5"/></g>
+        <g class="blip" data-key="agentic-robot-control" data-a="280" data-r="30"><title>Agentic Robot Control</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="vla-for-offroad" data-a="260" data-r="30"><title>VLA for Off-Road Autonomy</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="physical-reasoning-world-models" data-a="240" data-r="30"><title>Physical Reasoning in World Models</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="humanoid-loco-manipulation" data-a="40" data-r="30"><title>Humanoid Loco-Manipulation</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <circle cx="150" cy="150" r="3" fill="#5DCAA5"/>
+      </svg>
+    </div>
+    <div class="cos">
+      <div class="co" data-key="humanoids-retail">
+        <div class="top"><span class="name">Humanoids in Retail</span><span class="chip c-pilot">Pilot</span></div>
+        <p>Humanoid robots are moving into customer-facing and operational roles in retail environments, demonstrating capabilities in task execution, inventory management, and potentially customer service. Initial trials show promise for increasing efficiency and automating repetitive tasks in dynamic commercial spaces.</p>
+        <p class="watch"><strong>Watch for</strong> Growing adoption and increasing task complexity in public settings.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/">Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial</a></p>
+      </div>
+      <div class="co" data-key="real-world-data-collection">
+        <div class="top"><span class="name">Real-World Data Collection for Robotics</span><span class="chip c-research">Research</span></div>
+        <p>Focused efforts and significant investments are being made to collect real-world operational data for training advanced robotics and world models. This addresses a critical gap in enabling reliable autonomous decision-making and improving physical AI performance.</p>
+        <p class="watch"><strong>Watch for</strong> Acceleration of dedicated platforms and funding for data acquisition.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/">Humyn Labs raises $47M to collect real-world data for robotics</a></p>
+      </div>
+      <div class="co" data-key="robotics-cybersecurity">
+        <div class="top"><span class="name">Robotics Cybersecurity</span><span class="chip c-launch">Launch</span></div>
+        <p>The Physical AI ecosystem is facing increasing cybersecurity threats, with numerous zero-day vulnerabilities identified. This necessitates a proactive approach to security in robot software, tools, and operational frameworks to prevent exploitation and ensure safe, reliable deployment.</p>
+        <p class="watch"><strong>Watch for</strong> Urgent need for industry-wide security standards and research.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security">28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?</a></p>
+      </div>
+      <div class="co" data-key="agentic-robot-control">
+        <div class="top"><span class="name">Agentic Robot Control</span><span class="chip c-research">Research</span></div>
+        <p>Research is advancing agentic frameworks that enable robots to autonomously design, build, test, and perform complex, long-horizon tasks. This involves coordinating low-level policies with high-level reasoning agents to improve efficiency and reduce costs.</p>
+        <p class="watch"><strong>Watch for</strong> Improvements in efficiency and reliability for complex, multi-step tasks.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.26503v1">JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own</a> · <a href="https://arxiv.org/abs/2611.26341v1">Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation</a></p>
+      </div>
+      <div class="co" data-key="vla-for-offroad">
+        <div class="top"><span class="name">VLA for Off-Road Autonomy</span><span class="chip c-research">Research</span></div>
+        <p>Vision-Language-Action models are being optimized for autonomous driving in challenging off-road environments. Research focuses on reducing multimodal computation costs by decoupling visual plan generation from motion-conditioned execution, making VLA more practical for dynamic, complex terrains.</p>
+        <p class="watch"><strong>Watch for</strong> Faster and more robust navigation for autonomous vehicles in unstructured environments.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.26242v1">FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving</a></p>
+      </div>
+      <div class="co" data-key="physical-reasoning-world-models">
+        <div class="top"><span class="name">Physical Reasoning in World Models</span><span class="chip c-research">Research</span></div>
+        <p>Ongoing research investigates how world models learn physical laws and interactions. This includes methods to improve dynamics faithfulness, separate dynamics prediction from visual rendering, and understand if models implicitly capture complex physical phenomena without explicit physics losses.</p>
+        <p class="watch"><strong>Watch for</strong> Development of more physically consistent and generalizable world models.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.25980v1">Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models</a> · <a href="https://arxiv.org/abs/2611.25946v1">Point Dynamics as Proxy for Robotic World Models</a> · <a href="https://arxiv.org/abs/2611.25626v1">Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response</a></p>
+      </div>
+      <div class="co" data-key="humanoid-loco-manipulation">
+        <div class="top"><span class="name">Humanoid Loco-Manipulation</span><span class="chip c-research">Research</span></div>
+        <p>Significant research is focused on scaling humanoid intelligence using whole-body human experience, enabling tasks like skateboarding, and developing frameworks for long-horizon loco-manipulation. This includes combining VLA models with classical control for enhanced temporal and precision control.</p>
+        <p class="watch"><strong>Watch for</strong> Humanoids mastering complex movements and object interactions.</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.26596v1">PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation</a> · <a href="https://arxiv.org/abs/2611.26420v1">Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience</a> · <a href="https://arxiv.org/abs/2611.26054v1">Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning</a></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESEARCH -->
+<section id="research" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>All research, by theme</h2><p>Every paper we read this week</p></div>
+  <div class="filters" role="group" aria-label="Filter research by theme">
+    <button aria-pressed="true" data-f="all">All 57</button>
+    <button aria-pressed="false" data-f="embodied-ai-general">Embodied AI &amp; General Intelligence</button>
+    <button aria-pressed="false" data-f="perception-cv-robotics">Perception &amp; Computer Vision for Robotics</button>
+    <button aria-pressed="false" data-f="large-world-models">Large World Models &amp; Dynamics</button>
+    <button aria-pressed="false" data-f="vla-dexterous-manipulation">VLA &amp; Dexterous Manipulation</button>
+    <button aria-pressed="false" data-f="multi-robot-systems">Multi-Robot Systems &amp; RL for Robotics</button>
+    <button aria-pressed="false" data-f="other-papers">Other papers</button>
+  </div>
+  <div class="themes">
+    <div class="theme" data-t="embodied-ai-general"><h3>Embodied AI &amp; General Intelligence <small>12</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26519v1"><b>ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents</b><span>Presents ACE-Brain-0.7, a 9B vision-language model for execution-grounded reasoning in long-horizon embodied tasks, trained on 3.7 million question-answer pairs from human videos, robot episodes, and simulation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26503v1"><b>JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own</b><span>Introduces JARVIS, an embodied AI agent that autonomously designs, builds, and tests circuit boards, using a digital twin for rehearsal before physical experimentation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26444v1"><b>Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation</b><span>Proposes Mind2Act World, a diagnostic benchmark for embodied intelligence that evaluates history-based cognitive reasoning, precise physical execution, and their composition in robotic manipulation tasks.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26376v1"><b>Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience</b><span>Introduces UniCraft, a framework for learning generalizable robot manipulation skills by aligning heterogeneous interactions across benchmarks and robot embodiments, enabling zero-shot transfer.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26350v1"><b>PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation</b><span>Presents PUPPET, a cyber-physical framework that provides a continuously synchronized VR replica of a physical robotics laboratory to improve teleoperation data collection, reducing post-learning completion time.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26074v1"><b>Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network</b><span>Demonstrates successful brief bipedal stepping on a full-size H1-2 Unitree Humanoid robot using a biologically inspired spiking neural network trained with an e-prop learning scheme.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26046v1"><b>Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation</b><span>Proposes AgenticTask, an agent-based framework that scales embodied task collections in simulation for synthetic data generation and policy evaluation under human intent, expanding task instances on RoboCasa.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25958v1"><b>Learning optimal gaits and styles for terrain-adaptive quadruped locomotion</b><span>Shows that deep reinforcement learning with abstract oscillators enables quadruped robots to learn 11 gaits and locomotion styles, adapting zero-shot to diverse terrains and unseen gait couplings.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25788v1"><b>Collision-Free Is Not Enough: Passage-Conditioned Navigation for Wheeled-Legged Robots</b><span>Develops passage-conditioned navigation for wheeled-legged robots that uses learned event-based memory to improve success rates for navigating terrain transitions, preventing stalls or falls.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25580v1"><b>FlashX: Scaling Robotic Experience Reuse for Embodied Agents with CBA-Based NAND Flash</b><span>Introduces FlashX, a CBA-based NAND flash architecture that scales robotic experience reuse for embodied agents, improving task success by up to 12.24%p and achieving higher search throughput.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25575v1"><b>Trajectory-Calibrated Merging of Embodied Policies</b><span>Presents Trajectory-Calibrated Regression (TCR), an execution-aware framework that consolidates robot specialists into a single policy while preserving original inference graphs and achieving high task success.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25529v1"><b>CoachSI: Self-Improvement of Robot Policies with a Language Coach</b><span>Proposes CoachSI, a self-improvement method where a frozen VLM coaches robot policies in language to improve performance on long-horizon tasks, increasing unassisted success in unseen scenes.</span></a>
+      </div>
+    <div class="theme" data-t="perception-cv-robotics"><h3>Perception &amp; Computer Vision for Robotics <small>15</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26600v1"><b>A Tutorial on Complementarity-Based Contact Models for Robotics</b><span>A tutorial explaining complementarity-based contact models for rigid-body dynamics simulation, foundational for robotics applications.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26485v1"><b>An Open-Source ROS 2 Framework for Shared Control in Surgical Teleoperation: Integrating the Haply Inverse3 with the da Vinci Research Kit</b><span>Provides an open-source ROS 2 framework integrating a haptic device with the da Vinci Research Kit for haptic shared control in surgical teleoperation research.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26434v1"><b>HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation</b><span>Releases HumanCOIN, a 12,500-hour dataset capturing human intent in egocentric manipulation, recording observable traces along the intent pathway from decision to effect.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26390v1"><b>SpecFlow: Flow Matching in the Acceleration Spectrum for Multi-Agent Trajectory Forecasting</b><span>Introduces SpecFlow, a conditional flow-matching framework for multi-agent trajectory forecasting that treats DCT coefficients of accelerations as its generative state, improving dynamical coherence.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26302v1"><b>Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning</b><span>Addresses finite-budget exposure-aware informative path planning for mobile sensing agents using deep reinforcement learning, optimizing informativeness while limiting exposure to high field intensity.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26276v1"><b>I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks</b><span>Proposes a centralized framework for initial multi-robot LiDAR registration using pairwise coarse-to-fine alignment and deterministic plausibility checks to reduce incorrect pose hypotheses.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26242v1"><b>FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving</b><span>Optimizes off-road VLA inference by decoupling visual plan generation from motion-conditioned execution, reducing multimodal computation costs for frequent trajectory updates.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26167v1"><b>Planning to Stop: Factored Certification and Terminal Repair for Noncircular Robots</b><span>Presents GeoDiff, a motion-program planner for tight-space navigation that couples original-goal stopped-set inclusion, witness-guided terminal repair, and factored proof compilation for noncircular robots.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26127v1"><b>Spatially Conditioned Trajectory Diffusion</b><span>Introduces Spatially Conditioned Trajectory Diffusion (SCTD), a map-conditioned trajectory generator for multi-robot planning that avoids environmental obstacles and inter-robot collisions.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26083v1"><b>Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU</b><span>Formulates reference-conditioned velocity-domain spatiotemporal calibration for a multi-sensor suite (mmWave radar, event camera, IMU), enabling estimation of relative parameters without artificial targets.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26048v1"><b>AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction</b><span>Presents AGE-Capture, an autonomous, sensor-adaptive, and efficient active-capture framework for real UAVs that achieves higher scene reconstruction quality with less mission time and GPU memory.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26031v1"><b>Close&amp;Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour</b><span>Introduces Close&amp;Safe, a method for redundant manipulators that preserves continuous end-effector trajectories in contact-rich tasks by localizing avoidance maneuvers to only obstructed intervals.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25904v1"><b>Multiple-Camera Tracking of Rigid Objects</b><span>Describes a method for tracking rigid objects using one or several cameras by aligning a 3D model representation with image contours, minimizing image error.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25819v1"><b>SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking</b><span>Proposes SCCV-6D, a fully sparse multi-view RGB-D estimator for robust 6D pose estimation in robotic bin picking, achieving high accuracy under clutter and occlusion.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25553v1"><b>TwoPass: Draft-Guided Few-Step Video Prediction for Robotic Manipulation</b><span>Presents TwoPass, a self-conditioned training-and-inference framework for draft-guided few-step video prediction in robotic manipulation, achieving state-of-the-art results with fewer function evaluations.</span></a>
+      </div>
+    <div class="theme" data-t="large-world-models"><h3>Large World Models &amp; Dynamics <small>12</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26617v1"><b>One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning</b><span>Repurposes video diffusion transformers for self-supervised latent action learning from visual transitions, using a pretrained video generator as a prior for both inverse and forward dynamics.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26105v1"><b>PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation</b><span>Proposes PhysVAM, a Physics-oriented Future Value Action Model that improves dynamic object manipulation by representing anticipated interactions through their effects on future task progress.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25980v1"><b>Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models</b><span>Introduces AFFECT, an auxiliary training objective that improves dynamics faithfulness in world models by learning the distribution of visual changes induced by actions, enhancing their use in robotics.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25927v1"><b>Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models</b><span>Introduces Fast-JEPA, a latent world model planning framework that reorganizes predictive computation to support effective action-sequence search at low planning cost, advancing the success-latency Pareto frontier.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26366v1"><b>World Models Favor Learned Priors over Visual Evidence</b><span>Proposes Rule Inference for Transfer (RIFT) to improve world model prediction accuracy and physical consistency by inferring physical rules from visual evidence in short videos and applying them to new initial states.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26211v1"><b>SpecWM: Turning Verification into Refinement for Streaming World Models</b><span>Introduces SpecWM, a training-free inference framework for streaming world models that improves visual quality and speed by using verification-based speculative decoding techniques.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25946v1"><b>Point Dynamics as Proxy for Robotic World Models</b><span>Demonstrates that using 3D point dynamics as a proxy between dynamics prediction and visual rendering can improve physical consistency in robotic world models and reduce object motion error.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25671v1"><b>LATER: Learning Action-Conditioned Temporal Evidence Retrieval for Predictive World Models</b><span>Introduces LATER, an action-conditioned world model built on CF-JEPA, that learns to retrieve and utilize temporal physical evidence from early interactions to improve predictive world model accuracy.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25667v1"><b>CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control</b><span>Presents CauSyncVLA, an asynchronous dual-system controller that aligns perceptual-memory prediction and trajectory correction with actual robot execution using causal latent world modeling.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25626v1"><b>Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response</b><span>Investigates if video world models learn physical laws by testing their nonlinear forced response to excitation, finding that some models can reproduce linear and higher-order dynamics.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25610v1"><b>Hierarchical Spatiotemporal World Modeling with Content-Adaptive Spatial Addressing</b><span>Proposes HiSTFormer, a hierarchical spatiotemporal world model that preserves spatial structure despite localization drift in long-horizon, partially observable environments using content-adaptive spatial addressing.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25594v1"><b>Bradley-Terry Training Can Distort Outcome Probabilities of Initially Accurate Language World Models</b><span>Shows that Bradley-Terry training with a Bradley-Terry objective can distort outcome probabilities in initially accurate language world models, shifting probability onto outcomes not present in enumerated branches.</span></a>
+      </div>
+    <div class="theme" data-t="vla-dexterous-manipulation"><h3>VLA &amp; Dexterous Manipulation <small>11</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26596v1"><b>PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation</b><span>Proposes Physically Grounded Execution (PGX), a framework that offloads temporal and precision control to classical components, allowing VLAs to focus on stage-specific skill dynamics for long-horizon loco-manipulation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26565v1"><b>PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity</b><span>Introduces PhyDEX, a throwing benchmark for evaluating physical reasoning in VLA models, focusing on how objects interact with the environment through gravity, friction, inertia, and mass distribution.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26405v1"><b>TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action</b><span>Introduces TacInno, which isolates and uses &#x27;tactile innovation&#x27; as a training target for VLA models to learn contact dynamics beyond visual observations and executed actions, improving contact-rich manipulation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26385v1"><b>Beyond the Sink Interpretation: Radial Attention in Flow-Based VLA Policies</b><span>Analyzes radial attention in flow-based VLA policies, finding that high attention on first and last action tokens is due to rotary positional encoding, not an &#x27;action sink&#x27; behavior, with little effect on task success.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26239v1"><b>Teaching Vision-Language-Action Models to Stop Safely</b><span>Develops methods for VLA models to safely stop prohibited behaviors during execution using State-Aware Fallback Imitation (SAFI), providing explicit alternative responses at intermediate states.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26196v1"><b>EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL</b><span>Presents EmbodyAgent, an end-to-end post-training framework using distillation, SFT, and RL to transform open-weight VLMs into high-performing embodied agents, achieving an 84/100 success rate on LIBERO Spatial tasks.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26161v1"><b>One View, One Action: Spatially Generalizable VLAs through Observation-Aligned Experts and Cross Graph Consistency</b><span>Proposes OVOA-VLA, which learns to predict actions in each view&#x27;s camera frame to improve spatial generalization in multi-view VLA models, achieving an 88.1% average success rate on LIBERO-Plus.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26103v1"><b>UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation</b><span>Systematically compares velocity and endpoint prediction in flow-matching robot manipulation policies, demonstrating superior task success rates and efficiency by switching between endpoint recovery and velocity refinement.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26218v1"><b>MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers</b><span>Introduces MixReact, a unified framework for physics-based reactive humanoid control from text, audio, and video cues, integrating a Discrete-Continuous Mixture of Transformers for state prediction.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25683v1"><b>TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation</b><span>Proposes TipDex-VTLA, a Vision-Tactile-Language-Action (VTLA) policy that uses visual action reliability and tactile forecast verification to regulate execution-time refinement for dexterous manipulation, achieving 73.8% success in real-world tasks.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25656v1"><b>A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery</b><span>Presents A$^2$-VLA, a tool-adaptation framework that combines an embodied agent with a VLA policy to adapt to new tools via agentic affordance discovery, improving real-robot task success by 30.7 percentage points.</span></a>
+      </div>
+    <div class="theme" data-t="multi-robot-systems"><h3>Multi-Robot Systems &amp; RL for Robotics <small>5</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26613v1"><b>AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control</b><span>Evaluates frontier multimodal agents on direct low-level robot control capabilities across 12 manipulation benchmarks, introducing AgentRoboCritic for action-level analysis.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26293v1"><b>LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control</b><span>Introduces LocoMuJoCo, an open-source benchmark for imitation learning and reinforcement learning on whole-body control, offering 9 humanoid, 3 skeletal, and 4 quadruped embodiments.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26090v1"><b>Dynamic Human-Robot Role Allocation through Entropy-Based Monitoring and LLM Reasoning</b><span>Proposes a framework for dynamic human-robot role allocation that uses entropy-based monitoring and LLM reasoning to allow human initiative while dynamically assigning robot activities.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26054v1"><b>Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning</b><span>Introduces a deep reinforcement learning framework that enables humanoid robots like the K1 to learn object-mediated locomotion tasks such as skateboarding without demonstrations or analytic models.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.25637v1"><b>Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation</b><span>Presents FedDIA, a new aggregation method for federated reinforcement learning in robot navigation that considers client difficulty and improvement potential, outperforming baselines on mapless navigation.</span></a>
+      </div>
+    <div class="theme" data-t="other-papers"><h3>Other papers <small>2</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.26420v1"><b>Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience</b><span>Scaling humanoid intelligence using whole-body human experience from egocentric video datasets.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.26341v1"><b>Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation</b><span>Efficient agentic robot control reducing latency and costs for long-horizon manipulation tasks.</span></a>
+      </div>
+  </div>
+</div></section>
+
+<!-- PULSE -->
+<section id="pulse" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Topic pulse</h2><p>How many of this week's 71 items touched each area</p></div>
+  <div class="bars" data-reveal>
+    <div class="bar"><span>Embodied AI</span><div class="t"><div class="f" style="--w:100.0%"></div></div><span class="n">23</span></div>
+    <div class="bar"><span>Perception &amp; CV for Robotics</span><div class="t"><div class="f" style="--w:69.57%"></div></div><span class="n">16</span></div>
+    <div class="bar"><span>VLA (Vision-Language-Action Models)</span><div class="t"><div class="f" style="--w:56.52%"></div></div><span class="n">13</span></div>
+    <div class="bar"><span>Industry &amp; Commercial News</span><div class="t"><div class="f" style="--w:52.17%"></div></div><span class="n">12</span></div>
+    <div class="bar"><span>LWM (Large World Models)</span><div class="t"><div class="f" style="--w:52.17%"></div></div><span class="n">12</span></div>
+    <div class="bar"><span>Dexterous Manipulation</span><div class="t"><div class="f" style="--w:47.83%"></div></div><span class="n">11</span></div>
+    <div class="bar"><span>Humanoid Robots</span><div class="t"><div class="f" style="--w:47.83%"></div></div><span class="n">11</span></div>
+    <div class="bar"><span>Agentic Robotics</span><div class="t"><div class="f" style="--w:34.78%"></div></div><span class="n">8</span></div>
+  </div>
+</div></section>
+
+
+<section id="issue-nav" style="padding-top:0"><div class="wrap">
+  
+<nav class="issue-pager" aria-label="Issue navigation">
+  
+    <a class="prev" href="/distilled/physical-ai/2026/11/issue-03/"><small>Previous issue</small><b>DISTILLED Physical AI</b></a>
+  
+  <a class="all" href="/distilled/archive/">All issues</a>
+  
+    <a class="next" href="/distilled/physical-ai/2026/11/issue-05/"><small>Next issue</small><b>DISTILLED Physical AI Newsletter</b></a>
+  
+</nav>
+
+</div></section>
+
+
+
+<section id="collection"><div class="wrap">
+  <div class="collect">
+    <div>
+      <h2>The collection</h2>
+      <p>The links worth keeping from every issue go into <strong>awesome-physical-ai</strong>, an open list on GitHub sorted by theme. Star it to follow along, or open a pull request to add something we missed.</p>
+      <div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="https://github.com/alpanad/awesome-physical-ai">Open on GitHub</a></div>
+    </div>
+    
+    <div class="readme" data-reveal>
+      <div class="bar-top"><i></i><i></i><i></i><span>awesome-physical-ai / README.md</span></div>
+<pre><span class="line" style="--i:0"><span class="h"># Awesome Physical AI</span></span><span class="line" style="--i:1"><span class="c">&gt; Added from Issue 04:</span></span><span class="line" style="--i:2"> </span><span class="line" style="--i:3">- <span class="s">[Humyn Labs]</span> <span class="k">Data Collection</span> Raised $47M to collect real-world operational data for robotics and world models, addressing a critical need for physical AI development.</span><span class="line" style="--i:4">- <span class="s">[AGIBOT G2]</span> <span class="k">Humanoid Robot</span> Successfully completed a 24-hour convenience store trial in Shanghai, demonstrating practical task execution in a retail environment.</span><span class="line" style="--i:5">- <span class="s">[Agile Robots]</span> <span class="k">Robotics Manufacturer</span> Secured $500M funding to significantly expand the manufacturing and deployment capacity of their diverse robotic systems, including humanoids.</span><span class="line" style="--i:6">- <span class="s">[VicOne]</span> <span class="k">Cybersecurity</span> Identified 28 zero-day security vulnerabilities in the Physical AI ecosystem, highlighting the growing importance of cybersecurity for robotics.</span><span class="line" style="--i:7">- <span class="s">[Rockwell Automation]</span> <span class="k">Industrial Automation</span> Acquired AGILOX, a mobile robot maker, to expand its autonomous mobile robotics portfolio and strengthen its position in industrial automation.</span></pre>
+    </div>
+    
+  </div>
+</div></section>
+
+<section class="close" id="join"><div class="wrap">
+  <div>
+    <h2>One page of signal, every Friday</h2>
+    <p>Technology is changing rapidly, and it's hard to find the true signals amid the noise and hype. DISTILLED analyzes the major tech coverage platforms, tells you how mature each solution is, and what to monitor closely.</p>
+    <div class="legend">
+      <span class="chip c-research">Research</span><span class="chip c-pilot">Pilot</span><span class="chip c-launch">Commercial launch</span><span class="chip c-watch">Monitor closely</span>
+    </div>
+  </div>
+  <div>
+    <form class="sub" action="https://script.google.com/macros/s/AKfycbwWkCGg0sf7z2ZMVyLNGUTyrSfJ_7gykSAVtWTL3qeivHFpgtSHmyGKNS-9lb-qnu1ruw/exec" method="post" target="_blank" novalidate
+          data-fallback="Email subscriptions aren't configured yet.">
+      <input type="hidden" name="action" value="subscribe">
+      <input type="email" name="email" placeholder="you@company.com" aria-label="Email address" autocomplete="email" required>
+      <fieldset class="frequency-options">
+        <legend>Choose your newsletter frequency</legend>
+        <label><input type="checkbox" name="frequency" value="weekly" checked> Weekly only</label>
+        <label><input type="checkbox" name="frequency" value="daily_and_weekly"> Daily and weekly</label>
+      </fieldset>
+      <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+    <p class="note" role="status" aria-live="polite"></p>
+    <details class="unsubscribe">
+      <summary>Unsubscribe</summary>
+      <p>Enter your subscribed email. We’ll send a confirmation link before removing it.</p>
+      <form class="sub unsubscribe-form" action="https://script.google.com/macros/s/AKfycbwWkCGg0sf7z2ZMVyLNGUTyrSfJ_7gykSAVtWTL3qeivHFpgtSHmyGKNS-9lb-qnu1ruw/exec" method="post" target="_blank" novalidate
+            data-fallback="Unsubscribe requests aren't configured yet.">
+        <input type="hidden" name="action" value="unsubscribe">
+        <input type="email" name="email" placeholder="you@company.com" aria-label="Email address to unsubscribe" autocomplete="email" required>
+        <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-gold" type="submit">Request unsubscribe</button>
+      </form>
+      <p class="note" role="status" aria-live="polite"></p>
+    </details>
+    
+  </div>
+</div></section>
+
+
+</main>
+<footer><div class="wrap">
+  <span>DISTILLED is AI-assisted and human-reviewed. Not investment advice.</span>
+  <nav aria-label="Footer">
+    <a href="/distilled/archive/">Archive</a>
+    <a href="/distilled/about/">About</a>
+    <a href="https://github.com/alpanad/awesome-physical-ai">Collection</a>
+    <a href="/distilled/feed.xml">RSS</a>
+    
+    <a href="#top">Back to top</a>
+  </nav>
+</div></footer>
+
+<script src="/distilled/assets/js/distilled.js" defer></script>
+</body>
+</html>
