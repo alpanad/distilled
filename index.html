@@ -1,61 +1,221 @@
----
-layout: default
----
-{% assign latest = site.posts.first %}
-{% if latest %}
-  {% capture latest_url %}{{ latest.url | relative_url }}{% endcapture %}
-  {% capture latest_no %}{{ latest.issue | prepend: '0' | slice: -2, 2 }}{% endcapture %}
-  {% capture cta %}Read Issue {{ latest_no }}{% endcapture %}
-{% else %}
-  {% capture latest_url %}#join{% endcapture %}
-  {% capture cta %}Get the first issue{% endcapture %}
-{% endif %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>DISTILLED | Digest empowered by AI, meant for humans</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="DISTILLED" />
+<meta name="author" content="Alpana" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page." />
+<meta name="twitter:description" property="og:description" content="A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page." />
+<link rel="canonical" href="https://alpanad.github.io/distilled/" />
+<meta property="og:url" content="https://alpanad.github.io/distilled/" />
+<meta property="og:site_name" content="DISTILLED" />
+<meta property="og:image" content="https://alpanad.github.io/distilled/assets/img/og-image.jpg" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://alpanad.github.io/distilled/assets/img/og-image.jpg" />
+<meta name="twitter:title" content="DISTILLED" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Alpana" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Alpana"},"description":"A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.","headline":"DISTILLED","image":"https://alpanad.github.io/distilled/assets/img/og-image.jpg","name":"DISTILLED","url":"https://alpanad.github.io/distilled/"}</script>
+<!-- End Jekyll SEO tag -->
 
-{% include lab-hero.html kicker="Physical AI, every Friday" lede=site.description cta_href=latest_url cta_label=cta %}
-{% include ticker.html topics=latest.ticker %}
+<link type="application/atom+xml" rel="alternate" href="https://alpanad.github.io/distilled/feed.xml" title="DISTILLED" />
+<link rel="icon" href="/distilled/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/distilled/assets/css/distilled.css">
+<noscript><style>.rail .fill{width:var(--pos,66.6%)}.rail .marker{left:var(--pos,66.6%)}.split i,.bar .f{width:var(--w)}.paper::after,.issue-row::after{transform:scaleX(1)}.readme .line{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header id="masthead">
+  <a class="brand" href="/distilled/" aria-label="DISTILLED home">
+    <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M13 1L24.3 7.5V20.5L13 27L1.7 20.5V7.5Z" fill="#100D33" stroke="#5DCAA5" stroke-width="1.6"/><path d="M13 7C8.5 13 8.5 18.5 13 18.5C17.5 18.5 17.5 13 13 7Z" fill="#FAC775"/></svg>
+    DISTILLED
+  </a>
+  <nav aria-label="Main">
+    
+      
+      <a href="/distilled/physical-ai/2026/11/issue-05/">Latest issue</a>
+      <a href="/distilled/archive/">Archive</a>
+      <a href="https://github.com/alpanad/awesome-physical-ai">Collection</a>
+      <a href="/distilled/about/">About</a>
+      <a href="#join">Subscribe</a>
+    
+  </nav>
+  <span class="issue-tag">Physical AI, weekly</span>
+</header>
 
-{% if latest %}
+<main>
+
+
+
+
+<div class="hero" id="top">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="kicker"><span class="pulse"></span>Physical AI, every Friday</p>
+      <h1 class="title" aria-label="DISTILLED"><span style="--i:0">D</span><span style="--i:1">I</span><span style="--i:2">S</span><span style="--i:3">T</span><span style="--i:4">I</span><span style="--i:5">L</span><span style="--i:6">L</span><span style="--i:7">E</span><span style="--i:8">D</span></h1>
+      <div class="underline"></div>
+      <p class="tagline">Digest empowered by AI, meant for humans.</p>
+      <p class="lede">A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="/distilled/physical-ai/2026/11/issue-05/">Read Issue 05</a>
+        <a class="btn btn-ghost" href="#join">Choose your frequency</a>
+      </div>
+      <div class="readout">
+        <span>signals distilled <b id="distilled">0</b></span>
+        <span class="hint"><span class="hint-mouse">Move your pointer through the lab</span><span class="hint-touch">Tap or drag across the lab</span></span>
+      </div>
+    </div>
+    <div></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</div>
+
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="track"><span>AGIBOT<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Humyn Labs<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Boston Dynamics<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Agile Robots<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span></div></div>
+
+
+
 <section class="latest" id="latest"><div class="wrap">
   <div>
     <span class="tag">Latest issue</span>
-    <h2>{{ latest.title }}</h2>
-    <p class="meta">Issue {{ latest_no }}, published {{ latest.date | date: "%B %-d, %Y" }}</p>
-    <p>{{ latest.one_line }}</p>
-    {% if latest.story_title %}<p><strong style="color:#fff">Story of the week:</strong> {{ latest.story_title }}</p>{% endif %}
-    <div class="cta-row" style="margin-top:26px"><a class="btn btn-gold" href="{{ latest_url }}">Read the full issue</a></div>
+    <h2>DISTILLED Physical AI Newsletter</h2>
+    <p class="meta">Issue 05, published November 30, 2026</p>
+    <p>Major funding for Agile Robots, new Atlas trials, and a focus on real-world data collection for physical AI.</p>
+    <p><strong style="color:#fff">Story of the week:</strong> Agile Robots Secures $500M for Production Capacity Expansion</p>
+    <div class="cta-row" style="margin-top:26px"><a class="btn btn-gold" href="/distilled/physical-ai/2026/11/issue-05/">Read the full issue</a></div>
   </div>
-  {% if latest.signals %}
+  
   <div>
     <p class="list-head">This week's top signals</p>
-    <ol>{% for s in latest.signals %}<li>{{ s }}</li>{% endfor %}</ol>
+    <ol><li>Humyn Labs Raises $47M to Fuel Real-World Data Collection for Robotics and World Models</li><li>Boston Dynamics' Atlas Humanoid Begins First Non-Automotive Industrial Trial</li><li>AGIBOT G2 Humanoids Complete Extensive Trial in Shanghai Convenience Store</li><li>Manufacturing Data Gaps Hinder Physical AI Deployment</li></ol>
   </div>
-  {% endif %}
+  
 </div></section>
-{% endif %}
+
 
 <section id="recent"><div class="wrap">
   <div class="sec-head"><h2>Recent issues</h2><p>Newest first</p></div>
-  {% if latest %}
-    {% assign next_ts = latest.date | date: "%s" | plus: 604800 %}
-    {% assign next_no = latest.issue | plus: 1 | prepend: '0' | slice: -2, 2 %}
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if next_ts > now_ts %}
+  
+    
+    
+
+
     <div class="issue-row pending">
-      <span class="no">{{ next_no }}</span>
+      <span class="no">06</span>
       <span class="t">Distilling now <span class="dots"><i></i><i></i><i></i></span></span>
-      <span class="d">{{ next_ts | date: "%b %-d, %Y" }}</span>
+      <span class="d">Dec 7, 2026</span>
     </div>
-{% endif %}
-  {% endif %}
-  {% for p in site.posts limit:6 %}
-    <a class="issue-row" href="{{ p.url | relative_url }}">
-      <span class="no">{{ p.issue | prepend: '0' | slice: -2, 2 }}</span>
-      <span class="t">{{ p.title }}{% if forloop.first %} <span class="chip c-launch now">Latest</span>{% endif %}</span>
-      <span class="d">{{ p.date | date: "%b %-d, %Y" }}</span>
+
+  
+  
+    <a class="issue-row" href="/distilled/physical-ai/2026/11/issue-05/">
+      <span class="no">05</span>
+      <span class="t">DISTILLED Physical AI Newsletter <span class="chip c-launch now">Latest</span></span>
+      <span class="d">Nov 30, 2026</span>
     </a>
-  {% endfor %}
-  <a class="see-all" href="{{ '/archive/' | relative_url }}">See every issue in the archive</a>
+  
+    <a class="issue-row" href="/distilled/physical-ai/2026/11/issue-04/">
+      <span class="no">04</span>
+      <span class="t">DISTILLED Physical AI: Humanoids in Retail, Data for World Models, and Robotics Security</span>
+      <span class="d">Nov 28, 2026</span>
+    </a>
+  
+    <a class="issue-row" href="/distilled/physical-ai/2026/11/issue-03/">
+      <span class="no">03</span>
+      <span class="t">DISTILLED Physical AI</span>
+      <span class="d">Nov 27, 2026</span>
+    </a>
+  
+    <a class="issue-row" href="/distilled/physical-ai/2026/10/issue-01/">
+      <span class="no">01</span>
+      <span class="t">Digit 5, and robots that check their own work</span>
+      <span class="d">Oct 23, 2026</span>
+    </a>
+  
+  <a class="see-all" href="/distilled/archive/">See every issue in the archive</a>
 </div></section>
 
-{% include collection.html %}
-{% include subscribe.html %}
+
+
+<section id="collection"><div class="wrap">
+  <div class="collect">
+    <div>
+      <h2>The collection</h2>
+      <p>The links worth keeping from every issue go into <strong>awesome-physical-ai</strong>, an open list on GitHub sorted by theme. Star it to follow along, or open a pull request to add something we missed.</p>
+      <div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="https://github.com/alpanad/awesome-physical-ai">Open on GitHub</a></div>
+    </div>
+    
+    <div class="readme" data-reveal>
+      <div class="bar-top"><i></i><i></i><i></i><span>awesome-physical-ai / README.md</span></div>
+<pre><span class="line" style="--i:0"><span class="h"># Awesome Physical AI</span></span><span class="line" style="--i:1"><span class="c">&gt; Added from Issue 05:</span></span><span class="line" style="--i:2"> </span></pre>
+    </div>
+    
+  </div>
+</div></section>
+
+<section class="close" id="join"><div class="wrap">
+  <div>
+    <h2>One page of signal, every Friday</h2>
+    <p>Technology is changing rapidly, and it's hard to find the true signals amid the noise and hype. DISTILLED analyzes the major tech coverage platforms, tells you how mature each solution is, and what to monitor closely.</p>
+    <div class="legend">
+      <span class="chip c-research">Research</span><span class="chip c-pilot">Pilot</span><span class="chip c-launch">Commercial launch</span><span class="chip c-watch">Monitor closely</span>
+    </div>
+  </div>
+  <div>
+    <form class="sub" action="https://script.google.com/macros/s/AKfycbwWkCGg0sf7z2ZMVyLNGUTyrSfJ_7gykSAVtWTL3qeivHFpgtSHmyGKNS-9lb-qnu1ruw/exec" method="post" target="_blank" novalidate
+          data-fallback="Email subscriptions aren't configured yet.">
+      <input type="hidden" name="action" value="subscribe">
+      <input type="email" name="email" placeholder="you@company.com" aria-label="Email address" autocomplete="email" required>
+      <fieldset class="frequency-options">
+        <legend>Choose your newsletter frequency</legend>
+        <label><input type="checkbox" name="frequency" value="weekly" checked> Weekly only</label>
+        <label><input type="checkbox" name="frequency" value="daily_and_weekly"> Daily and weekly</label>
+      </fieldset>
+      <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+    <p class="note" role="status" aria-live="polite"></p>
+    <details class="unsubscribe">
+      <summary>Unsubscribe</summary>
+      <p>Enter your subscribed email. We’ll send a confirmation link before removing it.</p>
+      <form class="sub unsubscribe-form" action="https://script.google.com/macros/s/AKfycbwWkCGg0sf7z2ZMVyLNGUTyrSfJ_7gykSAVtWTL3qeivHFpgtSHmyGKNS-9lb-qnu1ruw/exec" method="post" target="_blank" novalidate
+            data-fallback="Unsubscribe requests aren't configured yet.">
+        <input type="hidden" name="action" value="unsubscribe">
+        <input type="email" name="email" placeholder="you@company.com" aria-label="Email address to unsubscribe" autocomplete="email" required>
+        <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-gold" type="submit">Request unsubscribe</button>
+      </form>
+      <p class="note" role="status" aria-live="polite"></p>
+    </details>
+    
+  </div>
+</div></section>
+
+
+</main>
+<footer><div class="wrap">
+  <span>DISTILLED is AI-assisted and human-reviewed. Not investment advice.</span>
+  <nav aria-label="Footer">
+    <a href="/distilled/archive/">Archive</a>
+    <a href="/distilled/about/">About</a>
+    <a href="https://github.com/alpanad/awesome-physical-ai">Collection</a>
+    <a href="/distilled/feed.xml">RSS</a>
+    
+    <a href="#top">Back to top</a>
+  </nav>
+</div></footer>
+
+<script src="/distilled/assets/js/distilled.js" defer></script>
+</body>
+</html>

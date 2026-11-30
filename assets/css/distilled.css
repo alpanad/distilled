@@ -65,10 +65,10 @@ header .issue-tag{font-size:13px;color:var(--lav)}
    The banner, alive. Noise drifts across the lab; the
    arm follows your pointer, and anything its drop
    touches is distilled into signal. ── */
-.hero{position:relative;min-height:100svh;background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
+.hero{position:relative;min-height:min(88svh,760px);background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
 #lab{position:absolute;inset:0;width:100%;height:100%;z-index:0;touch-action:pan-y}
-.hero-inner{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;min-height:100svh;
-  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;padding:110px var(--pad) 90px;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;min-height:min(88svh,760px);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;padding:96px var(--pad) 64px;pointer-events:none}
 .hero-copy{pointer-events:auto;max-width:34rem}
 .kicker{display:flex;align-items:center;gap:10px;color:var(--mint);font-size:14px;margin:0 0 22px}
 .pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(93,202,165,.6);animation:pulse 2.4s ease-out infinite}
@@ -100,7 +100,8 @@ h1.title span{display:inline-block;opacity:0;transform:translateY(.45em);filter:
 @keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 
 @media(max-width:860px) and (max-aspect-ratio:4/3){
-  .hero-inner{grid-template-columns:1fr;align-items:start;padding-top:96px;padding-bottom:46vh}
+  .hero{min-height:100svh}
+  .hero-inner{grid-template-columns:1fr;align-items:start;min-height:100svh;padding-top:96px;padding-bottom:46vh}
 }
 .hint-touch{display:none}
 @media(hover:none){.hint-mouse{display:none}.hint-touch{display:inline}}
@@ -140,6 +141,7 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 @media(max-width:860px){.story .wrap{grid-template-columns:1fr}}
 
 /* maturity track: the marker travels to where Digit 5 really is */
+.story .track-wrap{width:100%;min-width:0}
 .track-card{background:rgba(7,11,26,.5);border:1px solid rgba(175,169,236,.22);border-radius:18px;padding:26px 24px 22px}
 .track-card h3{font-size:15px;font-weight:600;margin:0 0 6px;color:#fff}
 .track-card .sub{font-size:14px;color:var(--lav);margin:0 0 30px}
@@ -156,8 +158,11 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .track-card .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
 .track-card .c-watch{color:#fff;border-color:rgba(175,169,236,.45)}
 .track-card .c-launch{background:#C0DD97;color:#173404}
+.track-highlights{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:8px}
+.track-highlights .chip{display:block;width:fit-content;max-width:100%;white-space:normal;line-height:1.35;box-sizing:border-box}
 
 /* ── THE WEEK IN NUMBERS ── */
+.oneline-heading{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.25;color:var(--ink-70);margin:0 0 12px}
 .oneline{font-family:var(--display);font-weight:500;font-size:clamp(22px,3vw,32px);line-height:1.35;margin:0 0 48px;max-width:30ch}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .stat .n{font-family:var(--display);font-weight:500;font-size:clamp(34px,4.6vw,52px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -172,12 +177,16 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .signal{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;padding:34px 0;border-top:1px solid var(--line)}
 .signal:first-of-type{border-top:none;padding-top:0}
 .signal .rank{font-family:var(--display);font-weight:700;font-size:64px;line-height:.9;color:transparent;-webkit-text-stroke:1.5px var(--teal)}
+.signal .copy{width:100%;max-width:62ch;min-width:0}
 .signal h3{font-family:var(--display);font-weight:500;font-size:clamp(20px,2.4vw,26px);line-height:1.3;margin:0 0 14px;max-width:30ch}
-.signal .why{margin:0 0 12px;max-width:62ch}
+.signal .why,.signal .detail,.signal .sources{width:100%;max-width:none;box-sizing:border-box}
+.signal .why{margin:0 0 12px}
 .signal .why strong{font-weight:600}
-.signal .detail{margin:0 0 14px;color:var(--ink-70);max-width:62ch;font-size:16px}
-.signal .foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.signal .papers{font-size:14px;color:var(--ink-50);margin-right:6px}
+.signal .detail{margin:0 0 14px;color:var(--ink-70);font-size:16px}
+.signal .sources{margin:0;font-size:14px;color:var(--ink-50)}
+.signal .sources a{text-underline-offset:2px}
+.signal .sources a:hover{color:var(--violet)}
+.signal .foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
 @media(max-width:640px){.signal{grid-template-columns:1fr;gap:6px}.signal .rank{font-size:44px}}
 
 /* ── WEEKEND TRIAL ── */
@@ -203,7 +212,7 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 @media(max-width:760px){.trial{grid-template-columns:1fr}.dropper{display:none}}
 
 /* ── INDUSTRY RADAR: a maturity scope ── */
-.radar-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.radar-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:start}
 .scope{background:var(--night);border-radius:50%;aspect-ratio:1;max-width:420px;width:100%;margin:0 auto;box-shadow:0 0 0 1px rgba(175,169,236,.25),0 30px 80px -30px rgba(26,22,69,.7)}
 .scope svg{width:100%;height:100%;display:block}
 .blip{cursor:pointer}
@@ -212,15 +221,21 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .ring-label{font-family:var(--sans);font-size:9px;fill:rgba(206,203,246,.55)}
 .blip-label{font-family:var(--sans);font-size:10px;fill:#E4E1FF;opacity:0;transition:opacity .2s}
 .blip.hot .blip-label{opacity:1}
+.cos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,56px);align-items:start}
 .co{padding:18px 4px 18px 18px;border-left:3px solid transparent;border-top:1px solid var(--line);cursor:default;transition:border-color .2s,background .2s}
 .co:first-child{border-top:none}
+.co:nth-child(2){border-top:none}
 .co.hot{border-left-color:var(--mint);background:var(--surface)}
 .co .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
 .co .name{font-weight:600;font-size:17px}
 .co p{margin:4px 0 0;font-size:15px;color:var(--ink-70)}
 .co .watch{color:var(--ink)}
 .co .watch strong{font-weight:600}
+.co .evidence{font-size:13px;line-height:1.5}
+.co .evidence a{text-decoration-color:var(--line);text-underline-offset:2px}
+.co .evidence a:hover{color:var(--violet)}
 @media(max-width:860px){.radar-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.cos{grid-template-columns:1fr}.co:nth-child(2){border-top:1px solid var(--line)}}
 
 /* ── RESEARCH BY THEME: filter it yourself ── */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
@@ -297,6 +312,16 @@ a.issue-row:hover .t,a.issue-row:hover .no{color:var(--violet)}
 .sub input{flex:1 1 220px;min-width:0;background:rgba(26,22,69,.7);border:1px solid rgba(175,169,236,.35);border-radius:999px;padding:14px 20px;font:400 16px/1 var(--sans);color:#fff;transition:border-color .2s}
 .sub input::placeholder{color:rgba(206,203,246,.5)}
 .sub input:focus{border-color:var(--mint);outline:none}
+.frequency-options{flex:1 0 100%;border:0;margin:8px 0;padding:0;color:var(--lav-2);font-size:14px}
+.frequency-options legend{margin-bottom:10px;color:#fff;font-weight:600}
+.frequency-options label{display:flex;align-items:center;gap:10px;margin:8px 0;cursor:pointer}
+.frequency-options input[type="checkbox"]{flex:none;width:18px;height:18px;margin:0;padding:0;border:0;border-radius:4px;background:transparent;accent-color:var(--mint)}
+.form-honeypot{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.form-honeypot input{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important}
+.unsubscribe{margin-top:22px;color:var(--lav-2);font-size:14px}
+.unsubscribe summary{width:fit-content;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.unsubscribe>p{margin-top:12px!important;font-size:14px}
+.unsubscribe-form{margin-top:12px}
 .note{font-size:14px;color:rgba(206,203,246,.65);margin:12px 0 0;min-height:1.4em}
 .note[data-state="ok"]{color:var(--mint)}
 .note[data-state="err"]{color:#F0997B}

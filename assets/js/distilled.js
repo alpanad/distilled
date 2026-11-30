@@ -183,6 +183,9 @@
       var box = form.parentNode;
       var note = $('.note', box);
       var input = $('input[type="email"]', form);
+      var action = $('input[name="action"]', form);
+      var isUnsubscribe = action && action.value === 'unsubscribe';
+      var frequencies = $$('input[name="frequency"]', form);
       if (!note || !input) return;
 
       function say(text, state) {
@@ -191,6 +194,16 @@
         else note.removeAttribute('data-state');
       }
       input.addEventListener('input', function () { say('', null); });
+      frequencies.forEach(function (frequency) {
+        frequency.addEventListener('change', function () {
+          if (frequency.checked) {
+            frequencies.forEach(function (other) {
+              if (other !== frequency) other.checked = false;
+            });
+          }
+          say('', null);
+        });
+      });
 
       form.addEventListener('submit', function (e) {
         var email = input.value.replace(/^\s+|\s+$/g, '');
@@ -200,12 +213,20 @@
           input.focus();
           return;
         }
+        if (!isUnsubscribe && !frequencies.some(function (frequency) { return frequency.checked; })) {
+          e.preventDefault();
+          say('Choose weekly only or daily and weekly.', 'err');
+          frequencies[0].focus();
+          return;
+        }
         if (!form.getAttribute('action')) {
           e.preventDefault();
           say(form.getAttribute('data-fallback') || 'Email sign-up opens soon.', null);
           return;
         }
-        say('Thanks! Check your inbox to confirm your subscription.', 'ok');
+        say(isUnsubscribe
+          ? 'Check your inbox to confirm the unsubscribe request.'
+          : 'Check your inbox to confirm your subscription.', 'ok');
         setTimeout(function () { form.reset(); }, 400);
       });
     });
