@@ -9,20 +9,11 @@
   <author><name>Alpana Dubey</name></author>
 
   <entry>
-    <title>DISTILLED Physical AI</title>
-    <link href="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-03/" rel="alternate" type="text/html" />
+    <title>Digit 4, and the robot that checks its own work</title>
+    <link href="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02/" rel="alternate" type="text/html" />
     <published>2026-11-27T09:00:00+05:30</published>
     <updated>2026-11-27T09:00:00+05:30</updated>
-    <id>https://alpanad.github.io/distilled/physical-ai/2026/11/issue-03</id>
-    <summary>Humanoids enter new industries, surgical robots scale, and research tackles embodied AI data, control, and physical understanding.</summary>
-  </entry>
-
-  <entry>
-    <title>Digit 5, and robots that check their own work</title>
-    <link href="https://alpanad.github.io/distilled/physical-ai/2026/10/issue-01/" rel="alternate" type="text/html" />
-    <published>2026-10-23T09:00:00+05:30</published>
-    <updated>2026-10-23T09:00:00+05:30</updated>
-    <id>https://alpanad.github.io/distilled/physical-ai/2026/10/issue-01</id>
+    <id>https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02</id>
     <summary>Robots are learning to check their own work, and world models are being trained to help policies rather than paint pixels.</summary>
   </entry>
 </feed>
