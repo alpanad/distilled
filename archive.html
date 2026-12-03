@@ -13,14 +13,7 @@ permalink: /archive/
 
   {% assign next_ts = latest.date | date: "%s" | plus: 604800 %}
   {% assign next_no = latest.issue | plus: 1 | prepend: '0' | slice: -2, 2 %}
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if next_ts > now_ts %}
-  <div class="issue-row pending">
-    <span class="no">{{ next_no }}</span>
-    <span class="t">Distilling now <span class="dots"><i></i><i></i><i></i></span></span>
-    <span class="d">{{ next_ts | date: "%b %-d, %Y" }}</span>
-  </div>
-{% endif %}
+  {% assign now_ts = site.time | date: "%s" | plus: 0 %}
 
   {% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
   {% for y in by_year %}
