@@ -24,7 +24,7 @@ permalink: /archive/
       {% for p in m.items %}
         <a class="issue-row" href="{{ p.url | relative_url }}">
           <span class="no">{{ p.issue | prepend: '0' | slice: -2, 2 }}</span>
-          <span class="t">{{ p.title }}</span>
+          <span class="t">{% if p.archive_title %}{{ p.archive_title }}{% else %}{{ p.title }}{% endif %}</span>
           <span class="d">{{ p.date | date: "%b %-d, %Y" }}</span>
         </a>
       {% endfor %}
