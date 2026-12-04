@@ -316,6 +316,7 @@ a.issue-row:hover .t,a.issue-row:hover .no{color:var(--violet)}
 .frequency-options legend{margin-bottom:10px;color:#fff;font-weight:600}
 .frequency-options label{display:flex;align-items:center;gap:10px;margin:8px 0;cursor:pointer}
 .frequency-options input[type="checkbox"]{flex:none;width:18px;height:18px;margin:0;padding:0;border:0;border-radius:4px;background:transparent;accent-color:var(--mint)}
+.frequency-intro{flex:1 0 100%;margin:8px 0 0!important;font-size:14px;color:var(--lav-2)}
 .form-honeypot{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .form-honeypot input{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important}
 .unsubscribe{margin-top:22px;color:var(--lav-2);font-size:14px}
