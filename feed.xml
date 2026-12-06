@@ -1,4 +1,214 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-04T12:46:27+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-11-27T09:00:00+05:30</published><updated>2026-11-27T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02/"><![CDATA[<!-- STORY OF THE WEEK -->
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-05T21:58:59+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-12-05T09:00:00+05:30</published><updated>2026-12-05T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/"><![CDATA[<!-- STORY OF THE WEEK -->
+<section class="story" id="story"><div class="wrap">
+  <div>
+    <span class="tag">Story of the week</span>
+    <h2>Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</h2>
+    <p>Continual post-training of vision-language-action (VLA) models has historically been bottlenecked by the high cost and labor of gathering human demonstrations.</p>
+    <p>Zetta-RSR introduces a method to bootstrap multiple rounds of autonomous data collection and training through a Real-Sim-Real pipeline starting from a small seed of human demos.</p>
+    <p>In simulation, the agent explores capability boundaries and constructs grounded skill interfaces to handle task handoffs and real robot recovery.</p>
+    <p><strong>Why it matters:</strong> Data acquisition remains the primary ceiling for physical AI foundation models. Autonomous bootstrapping frameworks like Zetta-RSR offer a path past human data bottlenecks.</p>
+    <p class="src">Research Community, reported by <a href="https://arxiv.org/abs/2611.41455v1">arXiv · AI+ML (Physical AI titles)</a></p>
+  </div>
+  <div class="track-wrap">
+    <div class="track-card" data-reveal style="--pos:0%">
+      <h3>Vision-Language-Action Models</h3>
+      <p class="sub">Active research</p>
+      <div class="rail"><div class="plan"></div><div class="fill"></div><div class="marker"></div></div>
+      <div class="stops"><span>Research</span><span>Pilot</span><span>Launch</span><span>At scale</span></div>
+    </div>
+    <div class="track-highlights">
+      <span class="chip c-research">Research / prototype</span>
+      <span class="chip c-watch">Watch VLA Post-Training Scaling</span>
+    </div>
+  </div>
+</div></section>
+
+<!-- NUMBERS -->
+<section id="numbers"><div class="wrap">
+  <h2 class="oneline-heading">This week in a nutshell</h2>
+  <p class="oneline">Physical AI dispatch exploring breakthrough vision-language-action models, world model scaling, and dexterous robot control.</p>
+  <div class="stats" data-reveal>
+    <div class="stat"><div class="n" data-count="50">50</div><div class="l">items analyzed: 48 preprints, 2 news stories, 0 white papers</div></div>
+    <div class="stat"><div class="n"><span data-count="0">0</span> <small>of 50</small></div>
+      <div class="split" aria-hidden="true"><i style="--w:100.0%;background:#7F77DD"></i><i style="--w:0.0%;background:#EF9F27"></i><i style="--w:0.0%;background:#1D9E75"></i></div>
+      <div class="l">across all report items: 0 pilots, 0 deployments</div></div>
+    <div class="stat"><div class="n" data-count="18">18</div><div class="l">items tagged Embodied AI, the busiest topic</div></div>
+    <div class="stat"><div class="n" data-count="17">17</div><div class="l">papers in Vision-language-action models</div></div>
+  </div>
+</div></section>
+
+<!-- SIGNALS -->
+<section id="signals" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Top signals</h2><p>Ranked by how much they change what you'd build</p></div>
+  <article class="signal">
+    <div class="rank" aria-hidden="true">1</div>
+    <div class="copy">
+      <h3>Unified Autoregressive Reasoning for Embodied Foundation Models</h3>
+      <p class="detail">SageVLA-A2 unifies multi-modal reasoning and action generation within a single autoregressive vision-language backbone, paired with a flow-matching decoder.</p>
+      <p class="why"><strong>Why it matters:</strong> Integrates long visual history and discrete actions into a shared backbone.</p>
+      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Monitor closely</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2612.06090v1">SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">2</div>
+    <div class="copy">
+      <h3>Tactile Sensing Investment in Physical AI Startups</h3>
+      <p class="detail">Enact Intelligence secured $30 million in pre-seed funding backed by prominent figures to focus on giving robots tactile sensing capabilities for delicate physical tasks.</p>
+      <p class="why"><strong>Why it matters:</strong> Addresses the critical gap of touch feedback in robotic manipulation.</p>
+      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Monitor closely</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/">Greater Zurich: A frontier lab for physical AI</a></p>
+    </div>
+  </article>
+
+  <article class="signal">
+    <div class="rank" aria-hidden="true">3</div>
+    <div class="copy">
+      <h3>Scaling Chain of Causation in Interactive World Models</h3>
+      <p class="detail">ABot-World-0.5 pairs Iris-5B and Halo-30B to maintain an unbroken Chain of Causation, doubling physical reliability as sample sizes and model capacity scale.</p>
+      <p class="why"><strong>Why it matters:</strong> Demonstrates substantial reliability gains as interactive world models scale.</p>
+      <div class="foot"><span class="chip c-research">Research / prototype</span></div>
+      <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2612.05986v1">ABot-World-0.5: Reliable Physical Intelligence via Scaling</a></p>
+    </div>
+  </article>
+</div></section>
+
+<!-- RADAR -->
+<section id="radar" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Tech radar</h2><p>Selected for notable, source-backed progress and relevance. Placement reflects deployment maturity, not predicted success.</p></div>
+  <div class="radar-grid">
+    <div class="scope">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Maturity scope">
+        <defs>
+          <radialGradient id="sweepFill" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 150) scale(140)">
+            <stop offset="0" stop-color="#5DCAA5" stop-opacity=".0"/><stop offset="1" stop-color="#5DCAA5" stop-opacity=".28"/>
+          </radialGradient>
+        </defs>
+        <g fill="none" stroke="rgba(175,169,236,.22)"><circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="138"/><line x1="150" y1="12" x2="150" y2="288"/><line x1="12" y1="150" x2="288" y2="150"/></g>
+        <text class="ring-label" x="154" y="110">Research</text><text class="ring-label" x="154" y="64">Pilot</text><text class="ring-label" x="154" y="20">Launch / At scale</text>
+        <g id="sweep"><path d="M150 150L288 150A138 138 0 0 0 255.7 61.3Z" fill="url(#sweepFill)"/><line x1="150" y1="150" x2="288" y2="150" stroke="#5DCAA5" stroke-width="1.5"/></g>
+        <g class="blip" data-key="vla-models" data-a="45" data-r="30"><title>Vision-Language-Action Models</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="world-models" data-a="135" data-r="30"><title>Large World Models &amp; Planning</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <circle cx="150" cy="150" r="3" fill="#5DCAA5"/>
+      </svg>
+    </div>
+    <div class="cos">
+      <div class="co" data-key="vla-models">
+        <div class="top"><span class="name">Vision-Language-Action Models</span><span class="chip c-research">Research</span></div>
+        <p>Integration of perception, reasoning, and closed-loop control in foundation models.</p>
+        <p class="watch"><strong>Watch for</strong> High priority</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.41455v1">Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</a> · <a href="https://arxiv.org/abs/2612.06090v1">SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</a></p>
+      </div>
+      <div class="co" data-key="world-models">
+        <div class="top"><span class="name">Large World Models &amp; Planning</span><span class="chip c-research">Research</span></div>
+        <p>Action-conditioned video and latent world models for physical reasoning.</p>
+        <p class="watch"><strong>Watch for</strong> Active monitoring</p>
+        <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.41771v1">Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</a> · <a href="https://arxiv.org/abs/2612.05986v1">ABot-World-0.5: Reliable Physical Intelligence via Scaling</a></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESEARCH -->
+<section id="research" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>All research, by theme</h2><p>Each paper has one primary theme</p></div>
+  <div class="filters" role="group" aria-label="Filter research by theme">
+    <button aria-pressed="true" data-f="all">All 48</button>
+    <button aria-pressed="false" data-f="vision-language-action-models">Vision-language-action models</button>
+    <button aria-pressed="false" data-f="world-models-and-planning">World models and planning</button>
+    <button aria-pressed="false" data-f="robot-learning-and-control">Robot learning and control</button>
+    <button aria-pressed="false" data-f="manipulation-and-dexterity">Manipulation and dexterity</button>
+    <button aria-pressed="false" data-f="humanoids-and-locomotion">Humanoids and locomotion</button>
+    <button aria-pressed="false" data-f="perception-and-sensing">Perception and sensing</button>
+    <button aria-pressed="false" data-f="simulation-and-sim-to-real-transfer">Simulation and sim-to-real transfer</button>
+    <button aria-pressed="false" data-f="reliability-and-evaluation">Reliability and evaluation</button>
+    <button aria-pressed="false" data-f="datasets-and-benchmarks">Datasets and benchmarks</button>
+  </div>
+  <div class="themes">
+    <div class="theme" data-t="vision-language-action-models"><h3>Vision-language-action models <small>17</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41455v1"><b>Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</b><span>Proposes Zetta-RSR for scaling VLA post-training via autonomous Real-Sim-Real data collection.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.06090v1"><b>SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</b><span>Introduces SageVLA-A2, an embodied foundation model using unified autoregressive reasoning for zero-shot instruction following.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41797v1"><b>RoMA: VLM as Universal Robot Policy via Environment Scaling</b><span>RoMA uses VLMs to model 3D scenes and infer geometry for universal robot policies.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41730v1"><b>Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections</b><span>Analyzes failure modes of VLA policies when robot grippers change, proposing training-free corrections.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41679v1"><b>Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals</b><span>Introduces kinematic residuals to adapt VLA policies for manipulating moving objects in dynamic scenes.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41672v1"><b>RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience</b><span>Training-free method using gripper-object geometry to guide VLA action generation from successful experience.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41640v1"><b>Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA</b><span>Analysis of language-action divergence in hybrid VLA models using interpretability tools.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41634v1"><b>SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models</b><span>Integrates classical skills into VLA models for improved robot control and generalization.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41603v1"><b>Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models</b><span>Proposes W2A4 quantization for VLA models to reduce on-board memory footprint for deployment.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41535v1"><b>ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation</b><span>Introduces ScoutNav for cost-efficient agentic vision-and-language navigation using look-act decoupling.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.40869v1"><b>GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models</b><span>Proposes gradient-weighted relevance attribution for flow-matching VLA models to improve action decoding efficiency.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.40787v1"><b>MOSAIC-VLA: Merged Visual Tokens Need Their Weight Back</b><span>Addresses attention weight reduction in VLA policies caused by visual token merging techniques.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.40705v1"><b>VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model</b><span>Introduces native spatial super-sensing capabilities to enhance robotic generalization in VLA models.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04141v1"><b>Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action</b><span>Bridging world prediction and robot action in vision-language-action models.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04051v1"><b>PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation</b><span>PACE improves long-horizon manipulation by internalizing execution pace conditioning in VLA models.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.03897v1"><b>Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models</b><span>Proposes deployment-time intelligence mechanisms to enhance VLA model execution reliability and adaptability.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.03702v1"><b>KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration</b><span>New embodied vision-language model integrating supervision and capabilities for spatial grounding and reasoning.</span></a>
+      </div>
+    <div class="theme" data-t="world-models-and-planning"><h3>World models and planning <small>13</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41771v1"><b>Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</b><span>Uses a learned world model to reduce simulator queries for perceptive legged locomotion training.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41697v1"><b>WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception</b><span>Proposes recursive self-improvement for humanoid whole-body manipulation using world-model planning and active perception.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41903v1"><b>LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control</b><span>Proposes LoopCA for joint 4D world modeling with looped computation and aligned camera-action control.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41666v1"><b>Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study</b><span>Empirical study on visual corruption effects on world-action model robustness.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41120v1"><b>ForeSay: Reading World-Model Predictions with Language</b><span>ForeSay interprets world-model predictions using language to enhance goal-image planning.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41027v1"><b>Reading Uncertainty from Frozen World Models for Visual Planning</b><span>Method to score action uncertainty using frozen visual world models for improved visual planning.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41017v1"><b>Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models</b><span>PREP framework uses frozen VLMs and latent world models to control new shapes from few logs.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.40621v1"><b>ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories</b><span>Introduces ActTrail, a video world model predicting point trajectories for action-faithful robot planning.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04008v1"><b>Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision</b><span>Cog-WM LHMM framework uses explicit memory and predictive supervision for long-horizon mobile manipulation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04228v1"><b>Synchro: Learning a Unified Video World Model with View-Time Autoregression</b><span>Synchro unifies single-player, multi-player, and source-video world exploration via view-time autoregression.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04158v1"><b>Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models</b><span>Proposes closed-loop adaptation for hierarchical world models to align high-level subgoals with low-level execution.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.03795v1"><b>MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models</b><span>Proposes MotionCast for dynamic memory in real-time world models to improve long-horizon generation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.05986v1"><b>ABot-World-0.5: Reliable Physical Intelligence via Scaling</b><span>ABot-World-0.5 focuses on reliable physical intelligence and causal consistency in interactive world models.</span></a>
+      </div>
+    <div class="theme" data-t="robot-learning-and-control"><h3>Robot learning and control <small>2</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41702v1"><b>Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge</b><span>Certified capability prediction method for modular robot teams that split and merge to ensure task feasibility.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04162v1"><b>DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale</b><span>Disaggregated framework for scalable continual robot learning with reinforcement learning.</span></a>
+      </div>
+    <div class="theme" data-t="manipulation-and-dexterity"><h3>Manipulation and dexterity <small>4</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41658v1"><b>RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation</b><span>Architecture-agnostic post-training method for enhancing real-world manipulation capabilities of humanoid robots.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41560v1"><b>RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures</b><span>Structured reward learning from diverse robot failures to capture broader policy behaviors in manipulation.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41530v1"><b>Morphological Symmetries of Deformable Objects: Theory, Taxonomy, and Applications to Robot Manipulation</b><span>Studies morphological symmetries of deformable objects to improve robot manipulation policies.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.03948v1"><b>EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands</b><span>EMR method enables efficient motion retargeting from human datasets to humanoids and dexterous hands.</span></a>
+      </div>
+    <div class="theme" data-t="humanoids-and-locomotion"><h3>Humanoids and locomotion <small>5</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41600v1"><b>FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion</b><span>Flow matching policy for distilling multi-gait humanoid locomotion controllers into a single efficient policy.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41643v1"><b>HoloMotion-2 Technical Report</b><span>Universal whole-body control framework for general-purpose humanoid robots serving diverse upstream systems.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41517v1"><b>Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation</b><span>Co-optimizes terrain and policy for physics-based humanoid motion imitation on complex 3D geometry.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41507v1"><b>RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation</b><span>Proposes agentic composition and adaptation to scale general-purpose humanoid intelligence.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.40646v1"><b>Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation</b><span>Proposes methods for robust, contact-aware, and autonomous humanoid loco-manipulation in human environments.</span></a>
+      </div>
+    <div class="theme" data-t="perception-and-sensing"><h3>Perception and sensing <small>1</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41562v1"><b>RANGER: Learning Socially Aware Visual Navigation Skills via Guided Exploration and Refinement</b><span>Learning socially aware visual navigation skills via guided exploration and refinement for human environments.</span></a>
+      </div>
+    <div class="theme" data-t="simulation-and-sim-to-real-transfer"><h3>Simulation and sim-to-real transfer <small>2</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41502v1"><b>SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning</b><span>Introduces SimScale, an agentic synthetic data pipeline to overcome sim-to-real bottlenecks.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.04066v1"><b>From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps</b><span>Transferring navigation policies from simple spatial representations to realistic environments to reduce simulation costs.</span></a>
+      </div>
+    <div class="theme" data-t="reliability-and-evaluation"><h3>Reliability and evaluation <small>2</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.40931v1"><b>RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success</b><span>RoboGrade metric evaluates robotic manipulation quality beyond binary success, capturing intermediate progress and recoverability.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2612.06308v1"><b>Introspective Features for Failure Prediction in Vision-Language-Action Models</b><span>Introspective features improve failure prediction in Vision-Language-Action models using internal signal relationships.</span></a>
+      </div>
+    <div class="theme" data-t="datasets-and-benchmarks"><h3>Datasets and benchmarks <small>2</small></h3>
+      <a class="paper" href="https://arxiv.org/abs/2611.41642v1"><b>MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation</b><span>Benchmark for evaluating memory capabilities in vision-language-action policies for mobile manipulation tasks.</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2611.41757v1"><b>WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation</b><span>Presents WorldOlympiad 2.0, a benchmark for evaluating embodied world models with self-evolving agents.</span></a>
+      </div>
+  </div>
+</div></section>
+
+<!-- PULSE -->
+<section id="pulse" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Topic pulse</h2><p>Top 8 overlapping domain tags across 50 items; each item can have multiple tags</p></div>
+  <div class="bars" data-reveal>
+    <div class="bar"><span>Embodied AI</span><div class="t"><div class="f" style="--w:100.0%"></div></div><span class="n">18</span></div>
+    <div class="bar"><span>VLA (Vision-Language-Action Models)</span><div class="t"><div class="f" style="--w:100.0%"></div></div><span class="n">18</span></div>
+    <div class="bar"><span>LWM (Large World Models)</span><div class="t"><div class="f" style="--w:88.89%"></div></div><span class="n">16</span></div>
+    <div class="bar"><span>Dexterous Manipulation</span><div class="t"><div class="f" style="--w:55.56%"></div></div><span class="n">10</span></div>
+    <div class="bar"><span>Humanoid Robots</span><div class="t"><div class="f" style="--w:55.56%"></div></div><span class="n">10</span></div>
+    <div class="bar"><span>Foundation Models for Robotics</span><div class="t"><div class="f" style="--w:33.33%"></div></div><span class="n">6</span></div>
+    <div class="bar"><span>Perception &amp; CV for Robotics</span><div class="t"><div class="f" style="--w:33.33%"></div></div><span class="n">6</span></div>
+    <div class="bar"><span>Sim-to-Real Transfer</span><div class="t"><div class="f" style="--w:33.33%"></div></div><span class="n">6</span></div>
+  </div>
+</div></section>]]></content><author><name>Alpana Dubey</name></author><category term="physical-ai" /><summary type="html"><![CDATA[Weekly dispatch tracking breakthroughs in embodied AI, vision-language-action models, and physical robotics.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://alpanad.github.io/distilled/assets/img/og-image.jpg" /><media:content medium="image" url="https://alpanad.github.io/distilled/assets/img/og-image.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-11-27T09:00:00+05:30</published><updated>2026-11-27T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/11/issue-02/"><![CDATA[<!-- STORY OF THE WEEK -->
 <section class="story" id="story"><div class="wrap">
   <div>
     <span class="tag">Story of the week</span>

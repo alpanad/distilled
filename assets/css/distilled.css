@@ -246,8 +246,8 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .theme{transition:opacity .35s ease}
 .theme[hidden]{display:none}
 .theme.dim{opacity:0}
-.theme h3{font-size:16px;font-weight:600;margin:16px 0 4px;display:flex;gap:10px;align-items:baseline}
-.theme h3 small{font-family:var(--mono);font-size:12px;color:var(--ink-50);font-weight:400}
+.theme h3{font-size:16px;font-weight:600;margin:16px 0 6px;display:flex;gap:10px;align-items:baseline;background:#000;color:#fff;padding:8px 12px;border-radius:4px}
+.theme h3 small{font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.72);font-weight:400;margin-left:auto}
 .paper{display:block;position:relative;padding:11px 0;text-decoration:none}
 .paper::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line);transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .paper.in::after{transform:scaleX(1)}
