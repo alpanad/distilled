@@ -43,6 +43,7 @@ a{color:inherit}
 ::selection{background:var(--gold);color:var(--indigo)}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 .wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.legacy-note{width:fit-content;max-width:calc(100% - 2 * var(--pad));margin:.5rem auto;padding:4px 12px;background:var(--gold);color:var(--indigo);border-radius:4px;font-size:13px;font-weight:500;line-height:1.4}
 
 /* ── scroll progress: mint at the start, gold at the end,
    the same journey the drop makes in the banner ── */
@@ -83,6 +84,9 @@ h1.title span{display:inline-block;opacity:0;transform:translateY(.45em);filter:
 @keyframes draw{to{transform:scaleX(1)}}
 .tagline{font-size:clamp(18px,2.1vw,22px);color:var(--lav-2);margin:0 0 10px}
 .lede{font-size:16px;color:rgba(206,203,246,.75);margin:0 0 30px;max-width:30rem}
+.hero--issue .tagline{font-size:14px;color:rgba(206,203,246,.75)}
+.hero--issue .lede{font-size:22px;line-height:1.35;font-weight:600;color:#F4F3FF}
+@media(max-width:420px){.hero--issue .lede{font-size:20px}}
 
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s,color .2s,border-color .2s}
@@ -256,6 +260,8 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .paper span{display:block;font-size:14.5px;color:var(--ink-50)}
 .paper:hover b{color:var(--violet)}
 @media(max-width:760px){.themes{grid-template-columns:1fr}}
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+@media(max-width:760px){.news-list{grid-template-columns:1fr}}
 
 /* ── TOPIC PULSE ── */
 .bars{display:grid;gap:12px;max-width:760px}

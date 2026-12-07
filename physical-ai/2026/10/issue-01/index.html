@@ -57,7 +57,7 @@
 <main>
 
 
-<div class="hero" id="top">
+<div class="hero hero--issue" id="top">
   <canvas id="lab" aria-hidden="true"></canvas>
   <div class="hero-inner">
     <div class="hero-copy">
@@ -84,6 +84,10 @@
 <div class="ticker" aria-hidden="true"><div class="ticker-track" id="track"><span>VLA reliability<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>World models for policies<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Digit 5 launch<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Humanoid motion data<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Tactile sensing<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Rivian buys Third Dimension<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Tesla Cybercab expansion<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span><span>Swarm control<svg width="9" height="12" viewBox="0 0 9 12"><path d="M4.5 0C1 5 1 9 4.5 9C8 9 8 5 4.5 0Z" fill="#FAC775"/></svg></span></div></div>
 
 
+
+<p class="legacy-note">This issue is based on an ad-hoc classification scheme (taxonomy) and is not directly comparable with Issue 03 onwards</p>
+
+
 <!-- STORY OF THE WEEK ────────────────────────── -->
 <section class="story" id="story"><div class="wrap">
   <div>
@@ -91,7 +95,7 @@
     <h2>Agility launches Digit 5, a humanoid built for 23&nbsp;kg industrial lifts</h2>
     <p>Agility is pitching Digit 5 around the economics of warehouse work: lifting standard 23&nbsp;kg bins, running longer on a new battery, and built to be deployed in the tens of thousands.</p>
     <p><strong>Why it matters:</strong> most humanoids are still demos. A product spec written around a real job and a real unit count is the clearest sign yet of the move from prototype to business.</p>
-    <p class="src">Agility Robotics, reported by <a href="TODO-LINK">IEEE Spectrum</a></p>
+    <p class="src">Agility Robotics, reported by <a href="https://spectrum.ieee.org/agility-robotics-digit-5-redesign">IEEE Spectrum</a></p>
   </div>
   <div class="track-card" data-reveal>
     <h3>Where Digit 5 really is</h3>
@@ -216,41 +220,41 @@
   </div>
   <div class="themes">
     <div class="theme" data-t="rel"><h3>Reliability and evaluation <small>5</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Progress Probes (P2)</b><span>Flags VLA failures without an outside model</span></a>
-      <a class="paper" href="TODO-LINK"><b>Echo</b><span>Policy predicts task status alongside its actions</span></a>
-      <a class="paper" href="TODO-LINK"><b>FastHarness</b><span>Learns when to call a large-model reviewer</span></a>
-      <a class="paper" href="TODO-LINK"><b>Sensorimotor Alignment</b><span>A cheap offline proxy for policy success</span></a>
-      <a class="paper" href="TODO-LINK"><b>Dual Exam</b><span>Tests agents and world models separately</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31613"><b>Progress Probes (P2)</b><span>Flags VLA failures without an outside model</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31569"><b>Echo</b><span>Policy predicts task status alongside its actions</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31427"><b>FastHarness</b><span>Learns when to call a large-model reviewer</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31670"><b>Sensorimotor Alignment</b><span>A cheap offline proxy for policy success</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31066"><b>Dual Exam</b><span>Tests agents and world models separately</span></a>
     </div>
     <div class="theme" data-t="wm"><h3>World models <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>DRILL</b><span>World models trained to improve policies</span></a>
-      <a class="paper" href="TODO-LINK"><b>DeXplicit</b><span>Explicit hand and object state for dexterity</span></a>
-      <a class="paper" href="TODO-LINK"><b>DiffDreamer</b><span>World model plus differentiable sim for drone racing</span></a>
-      <a class="paper" href="TODO-LINK"><b>An Introduction to World Models</b><span>A taxonomy of what "world model" means</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30814"><b>DRILL</b><span>World models trained to improve policies</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30781"><b>DeXplicit</b><span>Explicit hand and object state for dexterity</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31617"><b>DiffDreamer</b><span>World model plus differentiable sim for drone racing</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30789"><b>An Introduction to World Models</b><span>A taxonomy of what "world model" means</span></a>
     </div>
     <div class="theme" data-t="man"><h3>Manipulation and touch <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>OpenTac</b><span>Open, customizable 3D tactile skin</span></a>
-      <a class="paper" href="TODO-LINK"><b>SmolVLA-MoE</b><span>Mixture-of-experts for small multi-task VLAs</span></a>
-      <a class="paper" href="TODO-LINK"><b>FocusVLA</b><span>Picks the most useful camera view per step</span></a>
-      <a class="paper" href="TODO-LINK"><b>State-to-vision distillation</b><span>Vision policies for laparoscopic surgery</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31661"><b>OpenTac</b><span>Open, customizable 3D tactile skin</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30732"><b>SmolVLA-MoE</b><span>Mixture-of-experts for small multi-task VLAs</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31423"><b>FocusVLA</b><span>Picks the most useful camera view per step</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31010"><b>State-to-vision distillation</b><span>Vision policies for laparoscopic surgery</span></a>
     </div>
     <div class="theme" data-t="hum"><h3>Humanoids and motion <small>3</small></h3>
-      <a class="paper" href="TODO-LINK"><b>HiPHI</b><span>High-precision human motion dataset</span></a>
-      <a class="paper" href="TODO-LINK"><b>Attention-based contacts</b><span>Whole-body coordination on rough terrain</span></a>
-      <a class="paper" href="TODO-LINK"><b>Learning to Play Like a Pro</b><span>Separate planning and tracking for athletic motion</span></a>
+      <a class="paper" href="https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/"><b>HiPHI</b><span>High-precision human motion dataset</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31608"><b>Attention-based contacts</b><span>Whole-body coordination on rough terrain</span></a>
+      <a class="paper" href="https://content.knowledgehub.wiley.com/learning-to-play-like-a-pro-adaptive-motion-planning-and-tracking-for-humanoid-robots/"><b>Learning to Play Like a Pro</b><span>Separate planning and tracking for athletic motion</span></a>
     </div>
     <div class="theme" data-t="multi"><h3>Multi-robot and swarms <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Probabilistic energy modeling</b><span>One representation for many swarm missions</span></a>
-      <a class="paper" href="TODO-LINK"><b>Dispersive Tree Agreements</b><span>Decentralized real-time coordination</span></a>
-      <a class="paper" href="TODO-LINK"><b>Harmonic functions via root locus</b><span>Coordinated paths around obstacles</span></a>
-      <a class="paper" href="TODO-LINK"><b>Cooperative orbital transport</b><span>Spacecraft swarms moving a shared payload</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31371"><b>Probabilistic energy modeling</b><span>One representation for many swarm missions</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31540"><b>Dispersive Tree Agreements</b><span>Decentralized real-time coordination</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31625"><b>Harmonic functions via root locus</b><span>Coordinated paths around obstacles</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31562"><b>Cooperative orbital transport</b><span>Spacecraft swarms moving a shared payload</span></a>
     </div>
     <div class="theme" data-t="per"><h3>Perception, planning and deployment <small>5</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Point-level semantic mapping</b><span>Maps that update in changing scenes</span></a>
-      <a class="paper" href="TODO-LINK"><b>SCOPE</b><span>LLM-corrected scene graphs for long-horizon planning</span></a>
-      <a class="paper" href="TODO-LINK"><b>CoHelix</b><span>Propeller speed tracking from event cameras</span></a>
-      <a class="paper" href="TODO-LINK"><b>Multi-tool selection</b><span>Routing spoken commands to robot skills</span></a>
-      <a class="paper" href="TODO-LINK"><b>Robots in aged care</b><span>A review of real-world deployment challenges</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31476"><b>Point-level semantic mapping</b><span>Maps that update in changing scenes</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31518"><b>SCOPE</b><span>LLM-corrected scene graphs for long-horizon planning</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31384"><b>CoHelix</b><span>Propeller speed tracking from event cameras</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31013"><b>Multi-tool selection</b><span>Routing spoken commands to robot skills</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31149"><b>Robots in aged care</b><span>A review of real-world deployment challenges</span></a>
     </div>
   </div>
 </div></section>

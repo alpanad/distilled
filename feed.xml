@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-07T12:43:03+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-12-05T09:00:00+05:30</published><updated>2026-12-05T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/"><![CDATA[<!-- STORY OF THE WEEK -->
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-07T19:09:14+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">VLA and world model research scales as deployment news goes quiet</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/" rel="alternate" type="text/html" title="VLA and world model research scales as deployment news goes quiet" /><published>2026-12-05T09:00:00+05:30</published><updated>2026-12-05T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/"><![CDATA[<!-- STORY OF THE WEEK -->
 <section class="story" id="story"><div class="wrap">
   <div>
     <span class="tag">Story of the week</span>
@@ -25,7 +25,7 @@
 <!-- NUMBERS -->
 <section id="numbers"><div class="wrap">
   <h2 class="oneline-heading">This week in a nutshell</h2>
-  <p class="oneline">Physical AI dispatch exploring breakthrough vision-language-action models, world model scaling, and dexterous robot control.</p>
+  <p class="oneline">VLA and world model research scales as deployment news goes quiet</p>
   <div class="stats" data-reveal>
     <div class="stat"><div class="n" data-count="50">50</div><div class="stat-rule" aria-hidden="true"></div><div class="l">items analyzed: 48 preprints, 2 news stories</div></div>
 <div class="stat"><div class="n"><span data-count="18">18</span> <small>of 50</small></div><div class="stat-rule" aria-hidden="true"></div><div class="l">items carry the Embodied AI domain tag, a most-used domain</div></div>
@@ -73,7 +73,7 @@
 <!-- RADAR -->
 <section id="radar" style="padding-top:0"><div class="wrap">
   <div class="sec-head"><h2>Tech radar</h2><p>Selected for notable, source-backed progress and relevance. Placement reflects deployment maturity, not predicted success.</p></div>
-  <p class="radar-note">No selected radar items this week are classified as a planned or active pilot or beyond.</p>
+  <p class="radar-note">No items in this week's report are classified as a planned or active pilot or beyond.</p>
   <div class="radar-grid">
     <div class="scope">
       <svg viewBox="0 0 300 300" role="img" aria-label="Maturity scope">
@@ -187,6 +187,15 @@
       <a class="paper" href="https://arxiv.org/abs/2611.41642v1"><b>MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation</b><span>Benchmark for evaluating memory capabilities in vision-language-action policies for mobile manipulation tasks.</span></a>
       <a class="paper" href="https://arxiv.org/abs/2611.41757v1"><b>WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation</b><span>Presents WorldOlympiad 2.0, a benchmark for evaluating embodied world models with self-evolving agents.</span></a>
       </div>
+  </div>
+</div></section>
+
+<!-- NEWS -->
+<section id="news" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>News</h2><p>2 articles</p></div>
+  <div class="news-list">
+    <a class="paper" href="https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/"><b>Why humanoids need more than position feedback</b><span>Analysis argues humanoids require force and torque sensing beyond position feedback for improved control.</span></a>
+    <a class="paper" href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"><b>Greater Zurich: A frontier lab for physical AI</b><span>Enact Intelligence raises funding to develop tactile sensing capabilities for physical AI robots.</span></a>
   </div>
 </div></section>
 
@@ -490,7 +499,7 @@
     <h2>Agility launches Digit 5, a humanoid built for 23&nbsp;kg industrial lifts</h2>
     <p>Agility is pitching Digit 5 around the economics of warehouse work: lifting standard 23&nbsp;kg bins, running longer on a new battery, and built to be deployed in the tens of thousands.</p>
     <p><strong>Why it matters:</strong> most humanoids are still demos. A product spec written around a real job and a real unit count is the clearest sign yet of the move from prototype to business.</p>
-    <p class="src">Agility Robotics, reported by <a href="TODO-LINK">IEEE Spectrum</a></p>
+    <p class="src">Agility Robotics, reported by <a href="https://spectrum.ieee.org/agility-robotics-digit-5-redesign">IEEE Spectrum</a></p>
   </div>
   <div class="track-card" data-reveal>
     <h3>Where Digit 5 really is</h3>
@@ -615,41 +624,41 @@
   </div>
   <div class="themes">
     <div class="theme" data-t="rel"><h3>Reliability and evaluation <small>5</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Progress Probes (P2)</b><span>Flags VLA failures without an outside model</span></a>
-      <a class="paper" href="TODO-LINK"><b>Echo</b><span>Policy predicts task status alongside its actions</span></a>
-      <a class="paper" href="TODO-LINK"><b>FastHarness</b><span>Learns when to call a large-model reviewer</span></a>
-      <a class="paper" href="TODO-LINK"><b>Sensorimotor Alignment</b><span>A cheap offline proxy for policy success</span></a>
-      <a class="paper" href="TODO-LINK"><b>Dual Exam</b><span>Tests agents and world models separately</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31613"><b>Progress Probes (P2)</b><span>Flags VLA failures without an outside model</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31569"><b>Echo</b><span>Policy predicts task status alongside its actions</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31427"><b>FastHarness</b><span>Learns when to call a large-model reviewer</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31670"><b>Sensorimotor Alignment</b><span>A cheap offline proxy for policy success</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31066"><b>Dual Exam</b><span>Tests agents and world models separately</span></a>
     </div>
     <div class="theme" data-t="wm"><h3>World models <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>DRILL</b><span>World models trained to improve policies</span></a>
-      <a class="paper" href="TODO-LINK"><b>DeXplicit</b><span>Explicit hand and object state for dexterity</span></a>
-      <a class="paper" href="TODO-LINK"><b>DiffDreamer</b><span>World model plus differentiable sim for drone racing</span></a>
-      <a class="paper" href="TODO-LINK"><b>An Introduction to World Models</b><span>A taxonomy of what "world model" means</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30814"><b>DRILL</b><span>World models trained to improve policies</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30781"><b>DeXplicit</b><span>Explicit hand and object state for dexterity</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31617"><b>DiffDreamer</b><span>World model plus differentiable sim for drone racing</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30789"><b>An Introduction to World Models</b><span>A taxonomy of what "world model" means</span></a>
     </div>
     <div class="theme" data-t="man"><h3>Manipulation and touch <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>OpenTac</b><span>Open, customizable 3D tactile skin</span></a>
-      <a class="paper" href="TODO-LINK"><b>SmolVLA-MoE</b><span>Mixture-of-experts for small multi-task VLAs</span></a>
-      <a class="paper" href="TODO-LINK"><b>FocusVLA</b><span>Picks the most useful camera view per step</span></a>
-      <a class="paper" href="TODO-LINK"><b>State-to-vision distillation</b><span>Vision policies for laparoscopic surgery</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31661"><b>OpenTac</b><span>Open, customizable 3D tactile skin</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.30732"><b>SmolVLA-MoE</b><span>Mixture-of-experts for small multi-task VLAs</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31423"><b>FocusVLA</b><span>Picks the most useful camera view per step</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31010"><b>State-to-vision distillation</b><span>Vision policies for laparoscopic surgery</span></a>
     </div>
     <div class="theme" data-t="hum"><h3>Humanoids and motion <small>3</small></h3>
-      <a class="paper" href="TODO-LINK"><b>HiPHI</b><span>High-precision human motion dataset</span></a>
-      <a class="paper" href="TODO-LINK"><b>Attention-based contacts</b><span>Whole-body coordination on rough terrain</span></a>
-      <a class="paper" href="TODO-LINK"><b>Learning to Play Like a Pro</b><span>Separate planning and tracking for athletic motion</span></a>
+      <a class="paper" href="https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/"><b>HiPHI</b><span>High-precision human motion dataset</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31608"><b>Attention-based contacts</b><span>Whole-body coordination on rough terrain</span></a>
+      <a class="paper" href="https://content.knowledgehub.wiley.com/learning-to-play-like-a-pro-adaptive-motion-planning-and-tracking-for-humanoid-robots/"><b>Learning to Play Like a Pro</b><span>Separate planning and tracking for athletic motion</span></a>
     </div>
     <div class="theme" data-t="multi"><h3>Multi-robot and swarms <small>4</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Probabilistic energy modeling</b><span>One representation for many swarm missions</span></a>
-      <a class="paper" href="TODO-LINK"><b>Dispersive Tree Agreements</b><span>Decentralized real-time coordination</span></a>
-      <a class="paper" href="TODO-LINK"><b>Harmonic functions via root locus</b><span>Coordinated paths around obstacles</span></a>
-      <a class="paper" href="TODO-LINK"><b>Cooperative orbital transport</b><span>Spacecraft swarms moving a shared payload</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31371"><b>Probabilistic energy modeling</b><span>One representation for many swarm missions</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31540"><b>Dispersive Tree Agreements</b><span>Decentralized real-time coordination</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31625"><b>Harmonic functions via root locus</b><span>Coordinated paths around obstacles</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31562"><b>Cooperative orbital transport</b><span>Spacecraft swarms moving a shared payload</span></a>
     </div>
     <div class="theme" data-t="per"><h3>Perception, planning and deployment <small>5</small></h3>
-      <a class="paper" href="TODO-LINK"><b>Point-level semantic mapping</b><span>Maps that update in changing scenes</span></a>
-      <a class="paper" href="TODO-LINK"><b>SCOPE</b><span>LLM-corrected scene graphs for long-horizon planning</span></a>
-      <a class="paper" href="TODO-LINK"><b>CoHelix</b><span>Propeller speed tracking from event cameras</span></a>
-      <a class="paper" href="TODO-LINK"><b>Multi-tool selection</b><span>Routing spoken commands to robot skills</span></a>
-      <a class="paper" href="TODO-LINK"><b>Robots in aged care</b><span>A review of real-world deployment challenges</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31476"><b>Point-level semantic mapping</b><span>Maps that update in changing scenes</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31518"><b>SCOPE</b><span>LLM-corrected scene graphs for long-horizon planning</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31384"><b>CoHelix</b><span>Propeller speed tracking from event cameras</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31013"><b>Multi-tool selection</b><span>Routing spoken commands to robot skills</span></a>
+      <a class="paper" href="https://arxiv.org/abs/2610.31149"><b>Robots in aged care</b><span>A review of real-world deployment challenges</span></a>
     </div>
   </div>
 </div></section>
