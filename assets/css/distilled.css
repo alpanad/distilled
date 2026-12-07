@@ -149,10 +149,10 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .rail .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:2px;background:linear-gradient(90deg,var(--lav),var(--mint));transition:width 1.6s cubic-bezier(.2,.9,.2,1) .2s}
 .rail .plan{position:absolute;left:var(--pos,66.6%);right:0;top:-1px;border-top:2px dashed rgba(250,199,117,.6)}
 .rail .marker{position:absolute;top:50%;left:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px rgba(93,202,165,.22),0 0 18px rgba(93,202,165,.7);transition:left 1.6s cubic-bezier(.2,.9,.2,1) .2s}
-.stops{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;font-size:13px;color:var(--lav)}
-.stops span:nth-child(2){text-align:center;transform:translateX(-16%)}
-.stops span:nth-child(3){text-align:center;transform:translateX(16%);color:#fff;font-weight:600}
-.stops span:nth-child(4){text-align:right;color:var(--gold)}
+.stops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:16px;font-size:11px;line-height:1.25;color:var(--lav)}
+.stops span{overflow-wrap:anywhere;text-align:center}
+.stops span:first-child{text-align:left}
+.stops span:last-child{text-align:right}
 .track-card.in .fill{width:var(--pos,66.6%)}
 .track-card.in .marker{left:var(--pos,66.6%)}
 .track-card .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
@@ -164,10 +164,11 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 /* ── THE WEEK IN NUMBERS ── */
 .oneline-heading{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.25;color:var(--ink-70);margin:0 0 12px}
 .oneline{font-family:var(--display);font-weight:500;font-size:clamp(22px,3vw,32px);line-height:1.35;margin:0 0 48px;max-width:30ch}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px}
 .stat .n{font-family:var(--display);font-weight:500;font-size:clamp(34px,4.6vw,52px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .stat .n small{font-size:.42em;color:var(--ink-50);font-weight:400;letter-spacing:0}
 .stat .l{font-size:15px;color:var(--ink-70);margin-top:12px;max-width:24ch}
+.stat-rule{height:8px;border-radius:4px;margin-top:14px;background:#7F77DD}
 .split{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:14px;background:var(--track)}
 .split i{display:block;height:100%;width:0;transition:width 1.2s cubic-bezier(.2,.9,.2,1)}
 .stats.in .split i{width:var(--w)}
@@ -218,7 +219,7 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,34px);l
 .blip{cursor:pointer}
 .blip .core{transition:r .2s}
 .blip.hot .core{r:7}
-.ring-label{font-family:var(--sans);font-size:9px;fill:rgba(206,203,246,.55)}
+.ring-label{font-family:var(--sans);font-size:7.5px;fill:#CECBF6}
 .blip-label{font-family:var(--sans);font-size:10px;fill:#E4E1FF;opacity:0;transition:opacity .2s}
 .blip.hot .blip-label{opacity:1}
 .cos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,56px);align-items:start}

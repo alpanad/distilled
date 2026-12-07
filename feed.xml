@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-05T21:58:59+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-12-05T09:00:00+05:30</published><updated>2026-12-05T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/"><![CDATA[<!-- STORY OF THE WEEK -->
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://alpanad.github.io/distilled/feed.xml" rel="self" type="application/atom+xml" /><link href="https://alpanad.github.io/distilled/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-07T12:43:03+05:30</updated><id>https://alpanad.github.io/distilled/feed.xml</id><title type="html">DISTILLED</title><subtitle>A weekly digest on Physical AI. An AI research agent reads the papers and the news; a human checks the claims, labels how mature each thing really is, and cuts it down to one page.</subtitle><author><name>Alpana Dubey</name></author><entry><title type="html">DISTILLED Physical AI</title><link href="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/" rel="alternate" type="text/html" title="DISTILLED Physical AI" /><published>2026-12-05T09:00:00+05:30</published><updated>2026-12-05T09:00:00+05:30</updated><id>https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03</id><content type="html" xml:base="https://alpanad.github.io/distilled/physical-ai/2026/12/issue-03/"><![CDATA[<!-- STORY OF THE WEEK -->
 <section class="story" id="story"><div class="wrap">
   <div>
     <span class="tag">Story of the week</span>
@@ -7,18 +7,17 @@
     <p>Zetta-RSR introduces a method to bootstrap multiple rounds of autonomous data collection and training through a Real-Sim-Real pipeline starting from a small seed of human demos.</p>
     <p>In simulation, the agent explores capability boundaries and constructs grounded skill interfaces to handle task handoffs and real robot recovery.</p>
     <p><strong>Why it matters:</strong> Data acquisition remains the primary ceiling for physical AI foundation models. Autonomous bootstrapping frameworks like Zetta-RSR offer a path past human data bottlenecks.</p>
-    <p class="src">Research Community, reported by <a href="https://arxiv.org/abs/2611.41455v1">arXiv · AI+ML (Physical AI titles)</a></p>
+    <p class="src">Preprint &middot; <a href="https://arxiv.org/abs/2611.41455v1">arXiv · AI+ML (Physical AI titles)</a></p>
   </div>
   <div class="track-wrap">
     <div class="track-card" data-reveal style="--pos:0%">
       <h3>Vision-Language-Action Models</h3>
-      <p class="sub">Active research</p>
       <div class="rail"><div class="plan"></div><div class="fill"></div><div class="marker"></div></div>
-      <div class="stops"><span>Research</span><span>Pilot</span><span>Launch</span><span>At scale</span></div>
+      <div class="stops"><span>Research / prototype</span><span>Pilot (planned or active)</span><span>Commercial deployment</span><span>Large-scale deployment</span></div>
     </div>
     <div class="track-highlights">
       <span class="chip c-research">Research / prototype</span>
-      <span class="chip c-watch">Watch VLA Post-Training Scaling</span>
+      <span class="chip c-watch">Watch: VLA Post-Training Scaling</span>
     </div>
   </div>
 </div></section>
@@ -28,25 +27,22 @@
   <h2 class="oneline-heading">This week in a nutshell</h2>
   <p class="oneline">Physical AI dispatch exploring breakthrough vision-language-action models, world model scaling, and dexterous robot control.</p>
   <div class="stats" data-reveal>
-    <div class="stat"><div class="n" data-count="50">50</div><div class="l">items analyzed: 48 preprints, 2 news stories, 0 white papers</div></div>
-    <div class="stat"><div class="n"><span data-count="0">0</span> <small>of 50</small></div>
-      <div class="split" aria-hidden="true"><i style="--w:100.0%;background:#7F77DD"></i><i style="--w:0.0%;background:#EF9F27"></i><i style="--w:0.0%;background:#1D9E75"></i></div>
-      <div class="l">across all report items: 0 pilots, 0 deployments</div></div>
-    <div class="stat"><div class="n" data-count="18">18</div><div class="l">items tagged Embodied AI, the busiest topic</div></div>
-    <div class="stat"><div class="n" data-count="17">17</div><div class="l">papers in Vision-language-action models</div></div>
+    <div class="stat"><div class="n" data-count="50">50</div><div class="stat-rule" aria-hidden="true"></div><div class="l">items analyzed: 48 preprints, 2 news stories</div></div>
+<div class="stat"><div class="n"><span data-count="18">18</span> <small>of 50</small></div><div class="stat-rule" aria-hidden="true"></div><div class="l">items carry the Embodied AI domain tag, a most-used domain</div></div>
+<div class="stat"><div class="n"><span data-count="17">17</span> <small>of 48</small></div><div class="stat-rule" aria-hidden="true"></div><div class="l">papers in Vision-language-action models, the largest research theme</div></div>
   </div>
 </div></section>
 
 <!-- SIGNALS -->
 <section id="signals" style="padding-top:0"><div class="wrap">
-  <div class="sec-head"><h2>Top signals</h2><p>Ranked by how much they change what you'd build</p></div>
+  <div class="sec-head"><h2>Top signals</h2><p>Selected items worth your attention this week</p></div>
   <article class="signal">
     <div class="rank" aria-hidden="true">1</div>
     <div class="copy">
       <h3>Unified Autoregressive Reasoning for Embodied Foundation Models</h3>
       <p class="detail">SageVLA-A2 unifies multi-modal reasoning and action generation within a single autoregressive vision-language backbone, paired with a flow-matching decoder.</p>
       <p class="why"><strong>Why it matters:</strong> Integrates long visual history and discrete actions into a shared backbone.</p>
-      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Monitor closely</span></div>
+      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Action: Monitor closely</span></div>
       <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2612.06090v1">SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</a></p>
     </div>
   </article>
@@ -57,7 +53,7 @@
       <h3>Tactile Sensing Investment in Physical AI Startups</h3>
       <p class="detail">Enact Intelligence secured $30 million in pre-seed funding backed by prominent figures to focus on giving robots tactile sensing capabilities for delicate physical tasks.</p>
       <p class="why"><strong>Why it matters:</strong> Addresses the critical gap of touch feedback in robotic manipulation.</p>
-      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Monitor closely</span></div>
+      <div class="foot"><span class="chip c-watch">funding announcement</span><span class="chip c-watch">Action: Monitor closely</span></div>
       <p class="sources"><strong>Sources:</strong> <a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/">Greater Zurich: A frontier lab for physical AI</a></p>
     </div>
   </article>
@@ -68,7 +64,7 @@
       <h3>Scaling Chain of Causation in Interactive World Models</h3>
       <p class="detail">ABot-World-0.5 pairs Iris-5B and Halo-30B to maintain an unbroken Chain of Causation, doubling physical reliability as sample sizes and model capacity scale.</p>
       <p class="why"><strong>Why it matters:</strong> Demonstrates substantial reliability gains as interactive world models scale.</p>
-      <div class="foot"><span class="chip c-research">Research / prototype</span></div>
+      <div class="foot"><span class="chip c-research">Research / prototype</span><span class="chip c-watch">Action: Monitor closely</span></div>
       <p class="sources"><strong>Sources:</strong> <a href="https://arxiv.org/abs/2612.05986v1">ABot-World-0.5: Reliable Physical Intelligence via Scaling</a></p>
     </div>
   </article>
@@ -77,6 +73,7 @@
 <!-- RADAR -->
 <section id="radar" style="padding-top:0"><div class="wrap">
   <div class="sec-head"><h2>Tech radar</h2><p>Selected for notable, source-backed progress and relevance. Placement reflects deployment maturity, not predicted success.</p></div>
+  <p class="radar-note">No selected radar items this week are classified as a planned or active pilot or beyond.</p>
   <div class="radar-grid">
     <div class="scope">
       <svg viewBox="0 0 300 300" role="img" aria-label="Maturity scope">
@@ -85,25 +82,23 @@
             <stop offset="0" stop-color="#5DCAA5" stop-opacity=".0"/><stop offset="1" stop-color="#5DCAA5" stop-opacity=".28"/>
           </radialGradient>
         </defs>
-        <g fill="none" stroke="rgba(175,169,236,.22)"><circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="138"/><line x1="150" y1="12" x2="150" y2="288"/><line x1="12" y1="150" x2="288" y2="150"/></g>
-        <text class="ring-label" x="154" y="110">Research</text><text class="ring-label" x="154" y="64">Pilot</text><text class="ring-label" x="154" y="20">Launch / At scale</text>
+        <g fill="none" stroke="rgba(175,169,236,.22)"><circle cx="150" cy="150" r="34"/><circle cx="150" cy="150" r="68"/><circle cx="150" cy="150" r="102"/><circle cx="150" cy="150" r="136"/><line x1="150" y1="14" x2="150" y2="286"/><line x1="14" y1="150" x2="286" y2="150"/></g>
+        <text class="ring-label" x="154" y="122">Research / prototype</text><text class="ring-label" x="154" y="88">Pilot (planned or active)</text><text class="ring-label" x="154" y="54">Commercial deployment</text><text class="ring-label" x="154" y="20">Large-scale deployment</text>
         <g id="sweep"><path d="M150 150L288 150A138 138 0 0 0 255.7 61.3Z" fill="url(#sweepFill)"/><line x1="150" y1="150" x2="288" y2="150" stroke="#5DCAA5" stroke-width="1.5"/></g>
-        <g class="blip" data-key="vla-models" data-a="45" data-r="30"><title>Vision-Language-Action Models</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
-        <g class="blip" data-key="world-models" data-a="135" data-r="30"><title>Large World Models &amp; Planning</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="vla-models" data-a="45" data-r="20"><title>Vision-Language-Action Models</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
+        <g class="blip" data-key="world-models" data-a="135" data-r="20"><title>Large World Models &amp; Planning</title><circle class="halo" r="14" fill="#AFA9EC" opacity="0"/><circle class="core" r="5" fill="#AFA9EC"/></g>
         <circle cx="150" cy="150" r="3" fill="#5DCAA5"/>
       </svg>
     </div>
     <div class="cos">
       <div class="co" data-key="vla-models">
-        <div class="top"><span class="name">Vision-Language-Action Models</span><span class="chip c-research">Research</span></div>
+        <div class="top"><span class="name">Vision-Language-Action Models</span><span class="chip c-research">Research / prototype</span></div>
         <p>Integration of perception, reasoning, and closed-loop control in foundation models.</p>
-        <p class="watch"><strong>Watch for</strong> High priority</p>
         <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.41455v1">Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</a> · <a href="https://arxiv.org/abs/2612.06090v1">SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</a></p>
       </div>
       <div class="co" data-key="world-models">
-        <div class="top"><span class="name">Large World Models &amp; Planning</span><span class="chip c-research">Research</span></div>
+        <div class="top"><span class="name">Large World Models &amp; Planning</span><span class="chip c-research">Research / prototype</span></div>
         <p>Action-conditioned video and latent world models for physical reasoning.</p>
-        <p class="watch"><strong>Watch for</strong> Active monitoring</p>
         <p class="evidence"><strong>Evidence:</strong> <a href="https://arxiv.org/abs/2611.41771v1">Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</a> · <a href="https://arxiv.org/abs/2612.05986v1">ABot-World-0.5: Reliable Physical Intelligence via Scaling</a></p>
       </div>
     </div>
@@ -112,7 +107,7 @@
 
 <!-- RESEARCH -->
 <section id="research" style="padding-top:0"><div class="wrap">
-  <div class="sec-head"><h2>All research, by theme</h2><p>Each paper has one primary theme</p></div>
+  <div class="sec-head"><h2>Research themes</h2><p>Papers under each research theme. Research themes group papers whereas domain tags describe subject matter. The two may overlap.</p></div>
   <div class="filters" role="group" aria-label="Filter research by theme">
     <button aria-pressed="true" data-f="all">All 48</button>
     <button aria-pressed="false" data-f="vision-language-action-models">Vision-language-action models</button>
@@ -197,7 +192,7 @@
 
 <!-- PULSE -->
 <section id="pulse" style="padding-top:0"><div class="wrap">
-  <div class="sec-head"><h2>Topic pulse</h2><p>Top 8 overlapping domain tags across 50 items; each item can have multiple tags</p></div>
+  <div class="sec-head"><h2>Domain tags</h2><p>Top 8 of 14 domains. Items can carry several, so counts may exceed 50.</p></div>
   <div class="bars" data-reveal>
     <div class="bar"><span>Embodied AI</span><div class="t"><div class="f" style="--w:100.0%"></div></div><span class="n">18</span></div>
     <div class="bar"><span>VLA (Vision-Language-Action Models)</span><div class="t"><div class="f" style="--w:100.0%"></div></div><span class="n">18</span></div>
