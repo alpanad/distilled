@@ -226,7 +226,7 @@
         }
         say(isUnsubscribe
           ? 'Check your inbox to confirm the unsubscribe request.'
-          : 'Check your inbox to confirm your subscription.', 'ok');
+          : 'Check your inbox to confirm your subscription. If it does not arrive, check your spam folder.', 'ok');
         setTimeout(function () { form.reset(); }, 400);
       });
     });
