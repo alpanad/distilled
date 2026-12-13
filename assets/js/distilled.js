@@ -213,10 +213,12 @@
           input.focus();
           return;
         }
-        if (!isUnsubscribe && !frequencies.some(function (frequency) { return frequency.checked; })) {
+        if (!isUnsubscribe && !frequencies.some(function (frequency) {
+          return frequency.type === 'hidden' ? frequency.value === 'weekly' || frequency.value === 'daily_and_weekly' : frequency.checked;
+        })) {
           e.preventDefault();
           say('Choose weekly only or daily and weekly.', 'err');
-          frequencies[0].focus();
+          if (frequencies.length) frequencies[0].focus();
           return;
         }
         if (!form.getAttribute('action')) {
